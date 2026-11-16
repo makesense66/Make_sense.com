@@ -1,0 +1,30 @@
+{
+  "canvas": {
+    "bottom": 296,
+    "height": 216,
+    "left": -170,
+    "right": 550,
+    "top": 80,
+    "width": 720,
+    "x": -170,
+    "y": 80
+  },
+  "canvasCount": 1,
+  "dayOffset": "2380.4173",
+  "frame": "2",
+  "nightOffset": "2380.4173",
+  "preview": {
+    "bottom": 296,
+    "height": 216,
+    "left": -170,
+    "right": 550,
+    "top": 80,
+    "width": 720,
+    "x": -170,
+    "y": 80
+  },
+  "previewReady": "true",
+  "scrollWidth": 380,
+  "theme": "light",
+  "width": 390
+}

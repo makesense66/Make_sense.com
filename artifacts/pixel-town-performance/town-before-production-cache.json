@@ -1,0 +1,324 @@
+{
+  "resources": [
+    {
+      "duration": 0,
+      "encoded": 23108,
+      "path": "/_next/static/media/797e433ab948586e-s.p.0r6juujl39pe6.woff2",
+      "start": 141,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 74572,
+      "path": "/_next/static/media/a85fe84266768609-s.p.0h6ig86gwutp4.woff2",
+      "start": 141,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 29288,
+      "path": "/_next/static/media/caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2",
+      "start": 141,
+      "transfer": 0
+    },
+    {
+      "duration": 21.30000001192093,
+      "encoded": 0,
+      "path": "/avatar.jpg",
+      "start": 220.69999998807907,
+      "transfer": 300
+    },
+    {
+      "duration": 0,
+      "encoded": 12622,
+      "path": "/_next/static/chunks/3g2kzikfgdgt0.css",
+      "start": 220.80000001192093,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 1447,
+      "path": "/_next/static/chunks/0q6emw7531q__.css",
+      "start": 220.80000001192093,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 1975,
+      "path": "/_next/static/chunks/01_1jmi3urphx.js",
+      "start": 220.80000001192093,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 8801,
+      "path": "/_next/static/chunks/0hxqi5lh19x30.js",
+      "start": 220.80000001192093,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 71997,
+      "path": "/_next/static/chunks/224gnve3x3h3q.js",
+      "start": 220.80000001192093,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 45635,
+      "path": "/_next/static/chunks/2_klhggj8q9uq.js",
+      "start": 220.80000001192093,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 3940,
+      "path": "/_next/static/chunks/turbopack-3-ry682tkyiqk.js",
+      "start": 220.9000000059605,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 7600,
+      "path": "/_next/static/chunks/0_xb3ssh4x-nv.js",
+      "start": 220.9000000059605,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 7438,
+      "path": "/_next/static/chunks/0o552l3r9j-p_.js",
+      "start": 220.9000000059605,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 59605,
+      "path": "/_next/static/chunks/3dfhnxuohf1yf.js",
+      "start": 220.9000000059605,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 52771,
+      "path": "/_next/static/chunks/2x1scggdn9bhk.js",
+      "start": 220.9000000059605,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 8589,
+      "path": "/_next/static/chunks/0i982u7t3bgc4.js",
+      "start": 220.9000000059605,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 6062,
+      "path": "/_next/static/chunks/096oa81n_40cc.js",
+      "start": 221,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 25262,
+      "path": "/_next/static/chunks/357uxn50jmfrf.js",
+      "start": 221,
+      "transfer": 0
+    },
+    {
+      "duration": 40.099999994039536,
+      "encoded": 13390,
+      "path": "/_next/static/chunks/2uies3ucix-yq.js",
+      "start": 221,
+      "transfer": 13690
+    },
+    {
+      "duration": 18.200000017881393,
+      "encoded": 1018979,
+      "path": "/pixel-town/backgrounds/night.png",
+      "start": 236.5999999940395,
+      "transfer": 300
+    },
+    {
+      "duration": 37.400000005960464,
+      "encoded": 15086,
+      "path": "/favicon.ico",
+      "start": 463.59999999403954,
+      "transfer": 15386
+    },
+    {
+      "duration": 20.100000023841854,
+      "encoded": 9804,
+      "path": "/sounds/name.mp3",
+      "start": 464.699999988079,
+      "transfer": 300
+    },
+    {
+      "duration": 0,
+      "encoded": 9701,
+      "path": "/_next/static/chunks/2c099agm7frje.js",
+      "start": 472.800000011921,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 316812,
+      "path": "/_next/static/chunks/1ggs7234i1i1o.js",
+      "start": 2743.199999988079,
+      "transfer": 0
+    },
+    {
+      "duration": 21.400000005960464,
+      "encoded": 975627,
+      "path": "/pixel-town/backgrounds/day.png",
+      "start": 3102.9000000059605,
+      "transfer": 300
+    },
+    {
+      "duration": 22.599999994039536,
+      "encoded": 155632,
+      "path": "/pixel-town/characters/player-walk.png",
+      "start": 3103,
+      "transfer": 300
+    },
+    {
+      "duration": 23.400000005960464,
+      "encoded": 1018979,
+      "path": "/pixel-town/backgrounds/night.png",
+      "start": 3103,
+      "transfer": 300
+    },
+    {
+      "duration": 28.099999994039536,
+      "encoded": 22755,
+      "path": "/pixel-town/characters/player-idle.png",
+      "start": 3103.0999999940395,
+      "transfer": 300
+    },
+    {
+      "duration": 21.900000005960464,
+      "encoded": 8869,
+      "path": "/pixel-town/effects/moon.png",
+      "start": 3103.199999988079,
+      "transfer": 300
+    },
+    {
+      "duration": 28.900000005960464,
+      "encoded": 126765,
+      "path": "/pixel-town/effects/lights/street-lamp.png",
+      "start": 3103.199999988079,
+      "transfer": 300
+    },
+    {
+      "duration": 28.5,
+      "encoded": 47508,
+      "path": "/pixel-town/effects/matched/bookstore-door-interior-v1.png",
+      "start": 3103.199999988079,
+      "transfer": 300
+    },
+    {
+      "duration": 33.60000002384186,
+      "encoded": 89630,
+      "path": "/pixel-town/effects/lights/light-cone.png",
+      "start": 3103.199999988079,
+      "transfer": 300
+    },
+    {
+      "duration": 33.60000002384186,
+      "encoded": 88839,
+      "path": "/pixel-town/effects/lights/window-small.png",
+      "start": 3103.199999988079,
+      "transfer": 300
+    },
+    {
+      "duration": 33.599999994039536,
+      "encoded": 95235,
+      "path": "/pixel-town/effects/lights/window-wide.png",
+      "start": 3103.300000011921,
+      "transfer": 300
+    },
+    {
+      "duration": 33.69999998807907,
+      "encoded": 75206,
+      "path": "/pixel-town/ground/road-scene-strip.png",
+      "start": 3103.300000011921,
+      "transfer": 300
+    },
+    {
+      "duration": 39.19999998807907,
+      "encoded": 1943229,
+      "path": "/pixel-town/lianxu-street-trimmed.png",
+      "start": 3103.300000011921,
+      "transfer": 300
+    },
+    {
+      "duration": 34.29999998211861,
+      "encoded": 209718,
+      "path": "/pixel-town/props/tree.png",
+      "start": 3103.300000011921,
+      "transfer": 300
+    },
+    {
+      "duration": 32.5,
+      "encoded": 56570,
+      "path": "/pixel-town/props/street-lamp.png",
+      "start": 3103.4000000059605,
+      "transfer": 300
+    },
+    {
+      "duration": 33.79999998211861,
+      "encoded": 82563,
+      "path": "/pixel-town/props/bench.png",
+      "start": 3103.4000000059605,
+      "transfer": 300
+    },
+    {
+      "duration": 33.79999998211861,
+      "encoded": 74100,
+      "path": "/pixel-town/props/flower-pot.png",
+      "start": 3103.4000000059605,
+      "transfer": 300
+    },
+    {
+      "duration": 36.69999998807907,
+      "encoded": 154040,
+      "path": "/pixel-town/props/bicycle.png",
+      "start": 3103.4000000059605,
+      "transfer": 300
+    },
+    {
+      "duration": 35.69999998807907,
+      "encoded": 39884,
+      "path": "/pixel-town/props/mailbox.png",
+      "start": 3103.4000000059605,
+      "transfer": 300
+    },
+    {
+      "duration": 35.900000005960464,
+      "encoded": 59583,
+      "path": "/pixel-town/props/signpost.png",
+      "start": 3103.5,
+      "transfer": 300
+    },
+    {
+      "duration": 36.5,
+      "encoded": 82811,
+      "path": "/pixel-town/props/cat.png",
+      "start": 3103.5,
+      "transfer": 300
+    }
+  ],
+  "timings": {
+    "assetsReady": 3250.300000011921,
+    "createReady": 3283,
+    "createStarted": 3250.800000011921,
+    "firstFrame": 3284.5,
+    "gameConstructed": 2808.9000000059605,
+    "gameStarted": 2785.699999988079,
+    "importReady": 2785.699999988079,
+    "importStarted": 2742.9000000059605,
+    "mounted": 466.5,
+    "preloadStarted": 3102.5999999940395
+  }
+}

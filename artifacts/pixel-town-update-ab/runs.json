@@ -1,0 +1,716 @@
+[
+  {
+    "run": 1,
+    "group": "A",
+    "elapsedMs": 10004.300000071526,
+    "updateHz": 239.79688733673004,
+    "gpuPresentationFps": null,
+    "intervalMedianMs": 4.2,
+    "intervalP95Ms": 4.4,
+    "intervalP99Ms": 4.6,
+    "over16_7Percent": 0,
+    "over33_3Percent": 0,
+    "updateCalls": 2399,
+    "updateTotalMs": 117.00000023841858,
+    "updateMeanMs": 0.0487703210664521,
+    "mainTaskMs": 2817.2409999999995,
+    "layerize": {
+      "count": 2399,
+      "totalMs": 1102.3290000000013,
+      "selfMs": 1102.3290000000013
+    },
+    "recalculateStyle": {
+      "count": 2399,
+      "totalMs": 158.13900000000046,
+      "selfMs": 158.0610000000005
+    },
+    "styleMetricsMs": 157.224,
+    "longTaskCount": 0,
+    "longestTaskMs": 0,
+    "layerCount": 4,
+    "validation": {
+      "counts": {
+        "transform": 168,
+        "tabIndex": 504,
+        "distance": 4
+      },
+      "group": "A",
+      "paused": "false",
+      "theme": "light",
+      "canvasCount": 1,
+      "copies": 2,
+      "buttons": 6,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "errors": [],
+    "traceWindow": {
+      "frameId": "B312B018B17D7029A78A6DDD5898691D",
+      "main": {
+        "pid": 52928,
+        "tid": 51632
+      },
+      "startUs": 572082577835,
+      "endUs": 572092582099
+    },
+    "networkDuringSample": [],
+    "eventNames": [
+      "RunTask",
+      "UpdateLayoutTree",
+      "Layerize",
+      "UpdateLayer"
+    ]
+  },
+  {
+    "run": 2,
+    "group": "B",
+    "elapsedMs": 10002.799999952316,
+    "updateHz": 239.93281881187676,
+    "gpuPresentationFps": null,
+    "intervalMedianMs": 4.2,
+    "intervalP95Ms": 4.4,
+    "intervalP99Ms": 4.6,
+    "over16_7Percent": 0,
+    "over33_3Percent": 0,
+    "updateCalls": 2400,
+    "updateTotalMs": 105.09999907016754,
+    "updateMeanMs": 0.043791666279236474,
+    "mainTaskMs": 2769.9909999999995,
+    "layerize": {
+      "count": 2400,
+      "totalMs": 1112.1650000000006,
+      "selfMs": 1112.1080000000006
+    },
+    "recalculateStyle": {
+      "count": 2400,
+      "totalMs": 156.1860000000007,
+      "selfMs": 155.77600000000072
+    },
+    "styleMetricsMs": 154.78300000000002,
+    "longTaskCount": 0,
+    "longestTaskMs": 0,
+    "layerCount": 4,
+    "validation": {
+      "counts": {
+        "transform": 170,
+        "tabIndex": 0,
+        "distance": 4
+      },
+      "group": "B",
+      "paused": "false",
+      "theme": "light",
+      "canvasCount": 1,
+      "copies": 2,
+      "buttons": 6,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "errors": [],
+    "traceWindow": {
+      "frameId": "0CFC292CB9CC3FE1719399F5AA7DA633",
+      "main": {
+        "pid": 57292,
+        "tid": 960
+      },
+      "startUs": 572099674558,
+      "endUs": 572109677305
+    },
+    "networkDuringSample": [],
+    "eventNames": [
+      "RunTask",
+      "UpdateLayoutTree",
+      "Layerize",
+      "UpdateLayer"
+    ]
+  },
+  {
+    "run": 3,
+    "group": "C",
+    "elapsedMs": 10002.399999976158,
+    "updateHz": 240.04238982701384,
+    "gpuPresentationFps": null,
+    "intervalMedianMs": 4.2,
+    "intervalP95Ms": 4.4,
+    "intervalP99Ms": 4.5,
+    "over16_7Percent": 0,
+    "over33_3Percent": 0,
+    "updateCalls": 2401,
+    "updateTotalMs": 50.499998927116394,
+    "updateMeanMs": 0.021032902510252558,
+    "mainTaskMs": 1503.9839999999997,
+    "layerize": {
+      "count": 2401,
+      "totalMs": 8.072999999999887,
+      "selfMs": 8.072999999999887
+    },
+    "recalculateStyle": null,
+    "styleMetricsMs": 0,
+    "longTaskCount": 0,
+    "longestTaskMs": 0,
+    "layerCount": 4,
+    "validation": {
+      "counts": {
+        "transform": 0,
+        "tabIndex": 510,
+        "distance": 3
+      },
+      "group": "C",
+      "paused": "false",
+      "theme": "light",
+      "canvasCount": 1,
+      "copies": 2,
+      "buttons": 6,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "errors": [],
+    "traceWindow": {
+      "frameId": "85F7DFE5396F37D3C49E70003B5A0BEC",
+      "main": {
+        "pid": 56688,
+        "tid": 28164
+      },
+      "startUs": 572116491050,
+      "endUs": 572126493434
+    },
+    "networkDuringSample": [],
+    "eventNames": [
+      "RunTask",
+      "Layerize",
+      "UpdateLayer"
+    ]
+  },
+  {
+    "run": 4,
+    "group": "D",
+    "elapsedMs": 10002.099999904633,
+    "updateHz": 239.94961058406568,
+    "gpuPresentationFps": null,
+    "intervalMedianMs": 4.2,
+    "intervalP95Ms": 4.4,
+    "intervalP99Ms": 4.6,
+    "over16_7Percent": 0,
+    "over33_3Percent": 0,
+    "updateCalls": 2400,
+    "updateTotalMs": 118.4999988079071,
+    "updateMeanMs": 0.049374999503294624,
+    "mainTaskMs": 2946.4349999999995,
+    "layerize": {
+      "count": 2400,
+      "totalMs": 1109.3570000000013,
+      "selfMs": 1109.3170000000014
+    },
+    "recalculateStyle": {
+      "count": 2400,
+      "totalMs": 165.84800000000004,
+      "selfMs": 165.22600000000006
+    },
+    "styleMetricsMs": 164.058,
+    "longTaskCount": 0,
+    "longestTaskMs": 0,
+    "layerCount": 4,
+    "validation": {
+      "counts": {
+        "transform": 168,
+        "tabIndex": 504,
+        "distance": 0
+      },
+      "group": "D",
+      "theme": "light",
+      "canvasCount": 1,
+      "copies": 2,
+      "buttons": 6,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "errors": [],
+    "traceWindow": {
+      "frameId": "E041F73FDBA483D11310D2AA5B97AEC7",
+      "main": {
+        "pid": 27180,
+        "tid": 28728
+      },
+      "startUs": 572133086699,
+      "endUs": 572143088818
+    },
+    "networkDuringSample": [],
+    "eventNames": [
+      "RunTask",
+      "UpdateLayoutTree",
+      "Layerize",
+      "UpdateLayer"
+    ]
+  },
+  {
+    "run": 5,
+    "group": "C",
+    "elapsedMs": 10000.600000023842,
+    "updateHz": 240.08559486373574,
+    "gpuPresentationFps": null,
+    "intervalMedianMs": 4.2,
+    "intervalP95Ms": 4.4,
+    "intervalP99Ms": 4.6,
+    "over16_7Percent": 0,
+    "over33_3Percent": 0,
+    "updateCalls": 2401,
+    "updateTotalMs": 45.09999752044678,
+    "updateMeanMs": 0.01878383903392202,
+    "mainTaskMs": 1391.1140000000003,
+    "layerize": {
+      "count": 2401,
+      "totalMs": 7.509999999999867,
+      "selfMs": 7.509999999999867
+    },
+    "recalculateStyle": null,
+    "styleMetricsMs": 0,
+    "longTaskCount": 0,
+    "longestTaskMs": 0,
+    "layerCount": 4,
+    "validation": {
+      "counts": {
+        "transform": 0,
+        "tabIndex": 510,
+        "distance": 4
+      },
+      "group": "C",
+      "paused": "false",
+      "theme": "light",
+      "canvasCount": 1,
+      "copies": 2,
+      "buttons": 6,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "errors": [],
+    "traceWindow": {
+      "frameId": "0102C57C270E20AF4B68F41FBE096DC4",
+      "main": {
+        "pid": 57504,
+        "tid": 24348
+      },
+      "startUs": 572149829041,
+      "endUs": 572159829605
+    },
+    "networkDuringSample": [],
+    "eventNames": [
+      "RunTask",
+      "Layerize",
+      "UpdateLayer"
+    ]
+  },
+  {
+    "run": 6,
+    "group": "A",
+    "elapsedMs": 10002.5,
+    "updateHz": 240.0399900024994,
+    "gpuPresentationFps": null,
+    "intervalMedianMs": 4.2,
+    "intervalP95Ms": 4.4,
+    "intervalP99Ms": 4.6,
+    "over16_7Percent": 0,
+    "over33_3Percent": 0,
+    "updateCalls": 2401,
+    "updateTotalMs": 120.20000004768372,
+    "updateMeanMs": 0.05006247398903945,
+    "mainTaskMs": 2851.781,
+    "layerize": {
+      "count": 2401,
+      "totalMs": 1146.1189999999992,
+      "selfMs": 1146.1079999999993
+    },
+    "recalculateStyle": {
+      "count": 2401,
+      "totalMs": 155.38500000000073,
+      "selfMs": 155.25300000000072
+    },
+    "styleMetricsMs": 154.451,
+    "longTaskCount": 0,
+    "longestTaskMs": 0,
+    "layerCount": 4,
+    "validation": {
+      "counts": {
+        "transform": 170,
+        "tabIndex": 510,
+        "distance": 3
+      },
+      "group": "A",
+      "paused": "false",
+      "theme": "light",
+      "canvasCount": 1,
+      "copies": 2,
+      "buttons": 6,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "errors": [],
+    "traceWindow": {
+      "frameId": "885206837DA076DBEAAA26F0A99BDDF1",
+      "main": {
+        "pid": 47528,
+        "tid": 44876
+      },
+      "startUs": 572166085672,
+      "endUs": 572176088058
+    },
+    "networkDuringSample": [],
+    "eventNames": [
+      "RunTask",
+      "UpdateLayoutTree",
+      "Layerize",
+      "UpdateLayer"
+    ]
+  },
+  {
+    "run": 7,
+    "group": "D",
+    "elapsedMs": 10002.299999952316,
+    "updateHz": 240.04478969951376,
+    "gpuPresentationFps": null,
+    "intervalMedianMs": 4.2,
+    "intervalP95Ms": 4.4,
+    "intervalP99Ms": 4.6,
+    "over16_7Percent": 0,
+    "over33_3Percent": 0,
+    "updateCalls": 2401,
+    "updateTotalMs": 115.29999852180481,
+    "updateMeanMs": 0.04802165702699076,
+    "mainTaskMs": 2911.247,
+    "layerize": {
+      "count": 2401,
+      "totalMs": 1143.4809999999993,
+      "selfMs": 1143.4809999999993
+    },
+    "recalculateStyle": {
+      "count": 2401,
+      "totalMs": 160.26100000000085,
+      "selfMs": 160.17400000000083
+    },
+    "styleMetricsMs": 160.01200000000003,
+    "longTaskCount": 0,
+    "longestTaskMs": 0,
+    "layerCount": 4,
+    "validation": {
+      "counts": {
+        "transform": 170,
+        "tabIndex": 510,
+        "distance": 0
+      },
+      "group": "D",
+      "theme": "light",
+      "canvasCount": 1,
+      "copies": 2,
+      "buttons": 6,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "errors": [],
+    "traceWindow": {
+      "frameId": "A5516C47E91C7BEE465D2FE30D1977A1",
+      "main": {
+        "pid": 35592,
+        "tid": 60616
+      },
+      "startUs": 572182797095,
+      "endUs": 572192799420
+    },
+    "networkDuringSample": [],
+    "eventNames": [
+      "RunTask",
+      "UpdateLayoutTree",
+      "Layerize",
+      "UpdateLayer"
+    ]
+  },
+  {
+    "run": 8,
+    "group": "B",
+    "elapsedMs": 10002.5,
+    "updateHz": 239.94001499625094,
+    "gpuPresentationFps": null,
+    "intervalMedianMs": 4.2,
+    "intervalP95Ms": 4.4,
+    "intervalP99Ms": 4.5,
+    "over16_7Percent": 0,
+    "over33_3Percent": 0,
+    "updateCalls": 2400,
+    "updateTotalMs": 107.00000071525574,
+    "updateMeanMs": 0.04458333363135656,
+    "mainTaskMs": 2778.326,
+    "layerize": {
+      "count": 2400,
+      "totalMs": 1087.8430000000014,
+      "selfMs": 1087.8430000000014
+    },
+    "recalculateStyle": {
+      "count": 2400,
+      "totalMs": 165.51500000000024,
+      "selfMs": 165.45600000000022
+    },
+    "styleMetricsMs": 164.24099999999999,
+    "longTaskCount": 0,
+    "longestTaskMs": 0,
+    "layerCount": 4,
+    "validation": {
+      "counts": {
+        "transform": 170,
+        "tabIndex": 0,
+        "distance": 3
+      },
+      "group": "B",
+      "paused": "false",
+      "theme": "light",
+      "canvasCount": 1,
+      "copies": 2,
+      "buttons": 6,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "errors": [],
+    "traceWindow": {
+      "frameId": "0204B7A402623A214C106A24E2A92F10",
+      "main": {
+        "pid": 49884,
+        "tid": 51820
+      },
+      "startUs": 572199289189,
+      "endUs": 572209291731
+    },
+    "networkDuringSample": [],
+    "eventNames": [
+      "RunTask",
+      "UpdateLayoutTree",
+      "Layerize",
+      "UpdateLayer"
+    ]
+  },
+  {
+    "run": 9,
+    "group": "D",
+    "elapsedMs": 10002.600000023842,
+    "updateHz": 236.6384739961968,
+    "gpuPresentationFps": null,
+    "intervalMedianMs": 4.2,
+    "intervalP95Ms": 4.5,
+    "intervalP99Ms": 6.3,
+    "over16_7Percent": 0.08453085376162299,
+    "over33_3Percent": 0.08453085376162299,
+    "updateCalls": 2367,
+    "updateTotalMs": 132.89999914169312,
+    "updateMeanMs": 0.05614702118364728,
+    "mainTaskMs": 3493.924,
+    "layerize": {
+      "count": 2367,
+      "totalMs": 1328.7510000000052,
+      "selfMs": 1328.5680000000052
+    },
+    "recalculateStyle": {
+      "count": 2367,
+      "totalMs": 183.99200000000053,
+      "selfMs": 183.77600000000055
+    },
+    "styleMetricsMs": 182.596,
+    "longTaskCount": 0,
+    "longestTaskMs": 0,
+    "layerCount": 4,
+    "validation": {
+      "counts": {
+        "transform": 170,
+        "tabIndex": 510,
+        "distance": 0
+      },
+      "group": "D",
+      "theme": "light",
+      "canvasCount": 1,
+      "copies": 2,
+      "buttons": 6,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "errors": [],
+    "traceWindow": {
+      "frameId": "352F2D361979112F8D289C39555AC5F9",
+      "main": {
+        "pid": 50300,
+        "tid": 61076
+      },
+      "startUs": 572215643029,
+      "endUs": 572225645585
+    },
+    "networkDuringSample": [],
+    "eventNames": [
+      "RunTask",
+      "UpdateLayoutTree",
+      "Layerize",
+      "UpdateLayer"
+    ]
+  },
+  {
+    "run": 10,
+    "group": "C",
+    "elapsedMs": 10001.899999976158,
+    "updateHz": 239.85442765931657,
+    "gpuPresentationFps": null,
+    "intervalMedianMs": 4.2,
+    "intervalP95Ms": 4.5,
+    "intervalP99Ms": 5.3,
+    "over16_7Percent": 0,
+    "over33_3Percent": 0,
+    "updateCalls": 2399,
+    "updateTotalMs": 90.5,
+    "updateMeanMs": 0.03772405168820342,
+    "mainTaskMs": 2760.4950000000003,
+    "layerize": {
+      "count": 2399,
+      "totalMs": 18.049000000000298,
+      "selfMs": 18.049000000000298
+    },
+    "recalculateStyle": null,
+    "styleMetricsMs": 0,
+    "longTaskCount": 0,
+    "longestTaskMs": 0,
+    "layerCount": 4,
+    "validation": {
+      "counts": {
+        "transform": 0,
+        "tabIndex": 510,
+        "distance": 4
+      },
+      "group": "C",
+      "paused": "false",
+      "theme": "light",
+      "canvasCount": 1,
+      "copies": 2,
+      "buttons": 6,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "errors": [],
+    "traceWindow": {
+      "frameId": "2B88B4B7EF22AB2025DD8DF9B6727C41",
+      "main": {
+        "pid": 13864,
+        "tid": 19048
+      },
+      "startUs": 572240261910,
+      "endUs": 572250263731
+    },
+    "networkDuringSample": [],
+    "eventNames": [
+      "RunTask",
+      "Layerize",
+      "UpdateLayer"
+    ]
+  },
+  {
+    "run": 11,
+    "group": "B",
+    "elapsedMs": 10002.600000023842,
+    "updateHz": 239.13782416514692,
+    "gpuPresentationFps": null,
+    "intervalMedianMs": 4.2,
+    "intervalP95Ms": 4.8,
+    "intervalP99Ms": 5.8,
+    "over16_7Percent": 0,
+    "over33_3Percent": 0,
+    "updateCalls": 2392,
+    "updateTotalMs": 214.1999980211258,
+    "updateMeanMs": 0.08954849415598905,
+    "mainTaskMs": 5491.573999999999,
+    "layerize": {
+      "count": 2392,
+      "totalMs": 2120.859,
+      "selfMs": 2120.859
+    },
+    "recalculateStyle": {
+      "count": 2392,
+      "totalMs": 307.9300000000007,
+      "selfMs": 307.9300000000007
+    },
+    "styleMetricsMs": 307.254,
+    "longTaskCount": 0,
+    "longestTaskMs": 0,
+    "layerCount": 4,
+    "validation": {
+      "counts": {
+        "transform": 170,
+        "tabIndex": 0,
+        "distance": 4
+      },
+      "group": "B",
+      "paused": "false",
+      "theme": "light",
+      "canvasCount": 1,
+      "copies": 2,
+      "buttons": 6,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "errors": [],
+    "traceWindow": {
+      "frameId": "E12397BECC82DFBAD07FF564448E0AFF",
+      "main": {
+        "pid": 48144,
+        "tid": 25088
+      },
+      "startUs": 572263680347,
+      "endUs": 572273682851
+    },
+    "networkDuringSample": [],
+    "eventNames": [
+      "RunTask",
+      "UpdateLayoutTree",
+      "Layerize",
+      "UpdateLayer"
+    ]
+  },
+  {
+    "run": 12,
+    "group": "A",
+    "elapsedMs": 10001.600000023842,
+    "updateHz": 238.66181410917352,
+    "gpuPresentationFps": null,
+    "intervalMedianMs": 4.2,
+    "intervalP95Ms": 5,
+    "intervalP99Ms": 6.5,
+    "over16_7Percent": 0,
+    "over33_3Percent": 0,
+    "updateCalls": 2387,
+    "updateTotalMs": 238.90000212192535,
+    "updateMeanMs": 0.10008378806951208,
+    "mainTaskMs": 5612.815999999999,
+    "layerize": {
+      "count": 2387,
+      "totalMs": 2097.0519999999974,
+      "selfMs": 2097.0519999999974
+    },
+    "recalculateStyle": {
+      "count": 2387,
+      "totalMs": 295.71000000000157,
+      "selfMs": 295.6850000000016
+    },
+    "styleMetricsMs": 295.216,
+    "longTaskCount": 0,
+    "longestTaskMs": 0,
+    "layerCount": 4,
+    "validation": {
+      "counts": {
+        "transform": 168,
+        "tabIndex": 504,
+        "distance": 4
+      },
+      "group": "A",
+      "paused": "false",
+      "theme": "light",
+      "canvasCount": 1,
+      "copies": 2,
+      "buttons": 6,
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "errors": [],
+    "traceWindow": {
+      "frameId": "440FC109163BBC2EC85242B9634BB0C9",
+      "main": {
+        "pid": 39632,
+        "tid": 32564
+      },
+      "startUs": 572288476081,
+      "endUs": 572298477559
+    },
+    "networkDuringSample": [],
+    "eventNames": [
+      "RunTask",
+      "UpdateLayoutTree",
+      "Layerize",
+      "UpdateLayer"
+    ]
+  }
+]

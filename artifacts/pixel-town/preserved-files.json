@@ -1,0 +1,26 @@
+[
+  {
+    "file": "app/layout.tsx",
+    "unchanged": true
+  },
+  {
+    "file": "app/globals.css",
+    "unchanged": true
+  },
+  {
+    "file": "next.config.ts",
+    "unchanged": true
+  },
+  {
+    "file": "AGENTS.md",
+    "unchanged": true
+  },
+  {
+    "file": "features/portfolio/components/yodali-mark-isometric.tsx",
+    "unchanged": true
+  },
+  {
+    "file": "features/portfolio/components/yodali-mark-isometric.module.css",
+    "unchanged": true
+  }
+]

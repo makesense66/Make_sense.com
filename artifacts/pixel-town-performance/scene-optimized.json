@@ -1,0 +1,81 @@
+{
+  "background": "/pixel-town/optimized/backgrounds/day.webp",
+  "road": {
+    "id": "road",
+    "src": "/pixel-town/optimized/ground/road-scene-strip.webp",
+    "x": -130,
+    "baseline": 360,
+    "width": 1463
+  },
+  "street": {
+    "id": "continuous-street",
+    "src": "/pixel-town/optimized/lianxu-street-trimmed.webp",
+    "x": 0,
+    "baseline": 334,
+    "width": 1200,
+    "sourceCrop": {
+      "x": 11,
+      "y": 153,
+      "width": 2153,
+      "height": 417
+    }
+  },
+  "props": [
+    {
+      "id": "tree",
+      "src": "/pixel-town/optimized/props/tree.webp",
+      "x": 843,
+      "baseline": 339,
+      "width": 44
+    },
+    {
+      "id": "street-lamp",
+      "src": "/pixel-town/optimized/props/street-lamp.webp",
+      "x": 653,
+      "baseline": 340,
+      "width": 14
+    },
+    {
+      "id": "bench",
+      "src": "/pixel-town/optimized/props/bench.webp",
+      "x": 593,
+      "baseline": 345,
+      "width": 37
+    },
+    {
+      "id": "flower-pot",
+      "src": "/pixel-town/optimized/props/flower-pot.webp",
+      "x": 384,
+      "baseline": 341,
+      "width": 15
+    },
+    {
+      "id": "bicycle",
+      "src": "/pixel-town/optimized/props/bicycle.webp",
+      "x": 28,
+      "baseline": 345,
+      "width": 33
+    },
+    {
+      "id": "mailbox",
+      "src": "/pixel-town/optimized/props/mailbox.webp",
+      "x": 886,
+      "baseline": 341,
+      "width": 13
+    },
+    {
+      "id": "signpost",
+      "src": "/pixel-town/optimized/props/signpost.webp",
+      "x": 1173,
+      "baseline": 342,
+      "width": 16
+    },
+    {
+      "id": "cat",
+      "src": "/pixel-town/optimized/props/cat.webp",
+      "x": 550,
+      "baseline": 345,
+      "width": 20
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "criticalLightTextures": 14,
+  "criticalDarkTextures": 15,
+  "previewImagesPerTheme": 1,
+  "originalImagesPreserved": true,
+  "runtimeAssetsPresent": 19,
+  "immutableModules": [
+    {
+      "file": "town-motion.ts",
+      "unchanged": true
+    },
+    {
+      "file": "town-interaction.ts",
+      "unchanged": true
+    },
+    {
+      "file": "town-environment.ts",
+      "unchanged": true
+    },
+    {
+      "file": "interactive-zones.ts",
+      "unchanged": true
+    },
+    {
+      "file": "town-types.ts",
+      "unchanged": true
+    }
+  ]
+}

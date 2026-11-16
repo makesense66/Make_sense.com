@@ -1,0 +1,131 @@
+{
+  "decision": "rolled-back-no-consistent-LCP-benefit",
+  "environment": {
+    "viewport": "1280x900",
+    "deviceScaleFactor": 1,
+    "cache": "cleared and disabled before every navigation",
+    "network": {
+      "latencyMs": 80,
+      "downloadBytesPerSecond": 625000,
+      "uploadBytesPerSecond": 625000
+    },
+    "beforeUrl": "http://localhost:3000",
+    "trialUrl": "http://localhost:3104",
+    "browser": "Chrome/157.0.8103.51",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36"
+  },
+  "groups": [
+    {
+      "theme": "light",
+      "before": {
+        "n": 3,
+        "lcpSamples": [
+          2120,
+          2012,
+          2052
+        ],
+        "lcpMedian": 2052,
+        "requestStartSamples": [
+          329.39999997615814,
+          316.2999999523163,
+          328.2999999523163
+        ],
+        "requestStartMedian": 328.2999999523163,
+        "discoveryAfterResponseMedian": 246.79999995231628,
+        "afterThemeMedian": 9.799999952316284,
+        "priorities": [
+          "Low",
+          "Low",
+          "Low"
+        ],
+        "clsMedian": 0.0007261847190361047
+      },
+      "trial": {
+        "n": 3,
+        "lcpSamples": [
+          2092,
+          2028,
+          2008
+        ],
+        "lcpMedian": 2028,
+        "requestStartSamples": [
+          408.2999999523163,
+          317.10000002384186,
+          309.89999997615814
+        ],
+        "requestStartMedian": 317.10000002384186,
+        "discoveryAfterResponseMedian": 235,
+        "afterThemeMedian": 1,
+        "priorities": [
+          "High",
+          "High",
+          "High"
+        ],
+        "clsMedian": 0.0007261847190361047
+      }
+    },
+    {
+      "theme": "dark",
+      "before": {
+        "n": 3,
+        "lcpSamples": [
+          1964,
+          1996,
+          1980
+        ],
+        "lcpMedian": 1980,
+        "requestStartSamples": [
+          312.2000000476837,
+          326.59999990463257,
+          330.6999999284744
+        ],
+        "requestStartMedian": 326.59999990463257,
+        "discoveryAfterResponseMedian": 245,
+        "afterThemeMedian": 9.600000023841858,
+        "priorities": [
+          "Low",
+          "Low",
+          "Low"
+        ],
+        "clsMedian": 0.0007261847190361047
+      },
+      "trial": {
+        "n": 3,
+        "lcpSamples": [
+          2088,
+          2096,
+          2008
+        ],
+        "lcpMedian": 2088,
+        "requestStartSamples": [
+          306.59999990463257,
+          314.2999999523163,
+          314.2999999523163
+        ],
+        "requestStartMedian": 314.2999999523163,
+        "discoveryAfterResponseMedian": 232.39999997615814,
+        "afterThemeMedian": 1.1999999284744263,
+        "priorities": [
+          "High",
+          "High",
+          "High"
+        ],
+        "clsMedian": 0.0007261847190361047
+      }
+    }
+  ],
+  "integrityChecks": {
+    "allTwentyCasesSinglePreviewRequest": true,
+    "allTwentyCasesCorrectTheme": true,
+    "noRuntimeErrors": true,
+    "noObservedThemeFlip": true,
+    "trialPreloadsOneCorrectImage": true
+  },
+  "unchangedFiles": true,
+  "finalValidation": {
+    "typeScript": "passed",
+    "targetLint": "passed",
+    "productionBuild": "passed",
+    "activePreloadChange": false
+  }
+}

@@ -1,0 +1,110 @@
+.section {
+  width: 100%;
+  min-width: 0;
+
+}
+
+.viewport {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  aspect-ratio: 10 / 3;
+  overflow: clip;
+  background: #b9dce3 url("/pixel-town/backgrounds/day.png") center / cover;
+  image-rendering: pixelated;
+  touch-action: pan-y;
+}
+
+:global(.dark) .viewport {
+  background-image: url("/pixel-town/backgrounds/night.png");
+  background-color: #18283c;
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+}
+
+.canvas canvas {
+  display: block;
+  max-width: none;
+  image-rendering: pixelated;
+}
+
+.hitLayer {
+  position: absolute;
+  pointer-events: none;
+  z-index: 2;
+  overflow: clip;
+}
+
+.hitCopy {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.hitArea {
+  position: absolute;
+  display: block;
+  padding: 0;
+  background: transparent;
+  pointer-events: auto;
+  cursor: pointer;
+  border: 0;
+  outline: none;
+  touch-action: pan-y;
+}
+
+.hitArea:hover,
+.hitArea:focus-visible {
+  background: #ffffff24;
+}
+
+.hitArea:focus-visible {
+  outline: 2px solid #fff1b5;
+  outline-offset: -2px;
+}
+
+.hitLayer[data-locked="true"] .hitArea {
+  cursor: wait;
+  background: transparent;
+}
+
+.status {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+  text-align: center;
+  color: var(--foreground);
+  background: color-mix(in srgb, var(--background) 80%, transparent);
+}
+
+.status strong {
+  font-size: 14px;
+  font-weight: 500;
+}
+.status p {
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+@media (max-width: 600px) {
+  .viewport {
+    aspect-ratio: auto;
+    height: 216px;
+  }
+  /* A 720px-wide logical view preserves the player's readable size. Only
+     the centered viewport is cropped; scene coordinates remain unchanged. */
+  .canvas {
+    width: 720px;
+    height: 216px;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+  }
+}

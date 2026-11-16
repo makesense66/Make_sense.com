@@ -1,0 +1,78 @@
+[
+  {
+    "path": "/pixel-town/optimized/lianxu-street-trimmed.webp",
+    "status": 200
+  },
+  {
+    "path": "/pixel-town/optimized/backgrounds/night.webp",
+    "status": 200
+  },
+  {
+    "path": "/pixel-town/optimized/backgrounds/day.webp",
+    "status": 200
+  },
+  {
+    "path": "/pixel-town/optimized/props/tree.webp",
+    "status": 200
+  },
+  {
+    "path": "/pixel-town/optimized/characters/player-walk.webp",
+    "status": 200
+  },
+  {
+    "path": "/pixel-town/optimized/props/bicycle.webp",
+    "status": 200
+  },
+  {
+    "path": "/pixel-town/optimized/props/cat.webp",
+    "status": 200
+  },
+  {
+    "path": "/pixel-town/optimized/props/bench.webp",
+    "status": 200
+  },
+  {
+    "path": "/pixel-town/optimized/ground/road-scene-strip.webp",
+    "status": 200
+  },
+  {
+    "path": "/pixel-town/optimized/props/flower-pot.webp",
+    "status": 200
+  },
+  {
+    "path": "/pixel-town/optimized/props/signpost.webp",
+    "status": 200
+  },
+  {
+    "path": "/pixel-town/optimized/props/street-lamp.webp",
+    "status": 200
+  },
+  {
+    "path": "/pixel-town/optimized/effects/matched/bookstore-door-interior-v1.webp",
+    "status": 200
+  },
+  {
+    "path": "/pixel-town/optimized/props/mailbox.webp",
+    "status": 200
+  },
+  {
+    "path": "/pixel-town/optimized/characters/player-idle.webp",
+    "status": 200
+  },
+  {
+    "path": "/pixel-town/optimized/effects/moon.webp",
+    "status": 200
+  },
+  {
+    "path": "/pixel-town/preview-day.webp",
+    "status": 200
+  },
+  {
+    "path": "/pixel-town/preview-night.webp",
+    "status": 200
+  },
+  {
+    "path": "/pixel-town/scene.json",
+    "status": 200
+  }
+]

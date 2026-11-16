@@ -1,0 +1,284 @@
+{
+  "resources": [
+    {
+      "duration": 0,
+      "encoded": 23108,
+      "path": "/_next/static/media/797e433ab948586e-s.p.0r6juujl39pe6.woff2",
+      "start": 96.5,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 74572,
+      "path": "/_next/static/media/a85fe84266768609-s.p.0h6ig86gwutp4.woff2",
+      "start": 96.5,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 29288,
+      "path": "/_next/static/media/caa3a2e1cccd8315-s.p.0wgildi0cnwt9.woff2",
+      "start": 96.5,
+      "transfer": 0
+    },
+    {
+      "duration": 66.2999999821186,
+      "encoded": 0,
+      "path": "/avatar.jpg",
+      "start": 147.7000000178814,
+      "transfer": 300
+    },
+    {
+      "duration": 0,
+      "encoded": 12622,
+      "path": "/_next/static/chunks/3g2kzikfgdgt0.css",
+      "start": 147.90000000596046,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 1975,
+      "path": "/_next/static/chunks/01_1jmi3urphx.js",
+      "start": 148,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 8801,
+      "path": "/_next/static/chunks/0hxqi5lh19x30.js",
+      "start": 148,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 71997,
+      "path": "/_next/static/chunks/224gnve3x3h3q.js",
+      "start": 148,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 45635,
+      "path": "/_next/static/chunks/2_klhggj8q9uq.js",
+      "start": 148,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 3940,
+      "path": "/_next/static/chunks/turbopack-3-ry682tkyiqk.js",
+      "start": 148,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 7600,
+      "path": "/_next/static/chunks/0_xb3ssh4x-nv.js",
+      "start": 148,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 7438,
+      "path": "/_next/static/chunks/0o552l3r9j-p_.js",
+      "start": 148,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 59605,
+      "path": "/_next/static/chunks/3dfhnxuohf1yf.js",
+      "start": 148,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 52771,
+      "path": "/_next/static/chunks/2x1scggdn9bhk.js",
+      "start": 148,
+      "transfer": 0
+    },
+    {
+      "duration": 88.80000001192093,
+      "encoded": 1557,
+      "path": "/_next/static/chunks/261n3lxbc3ch9.css",
+      "start": 148,
+      "transfer": 1857
+    },
+    {
+      "duration": 0,
+      "encoded": 8589,
+      "path": "/_next/static/chunks/0i982u7t3bgc4.js",
+      "start": 148.09999999403954,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 6062,
+      "path": "/_next/static/chunks/096oa81n_40cc.js",
+      "start": 148.09999999403954,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 25262,
+      "path": "/_next/static/chunks/357uxn50jmfrf.js",
+      "start": 148.09999999403954,
+      "transfer": 0
+    },
+    {
+      "duration": 90.30000001192091,
+      "encoded": 13929,
+      "path": "/_next/static/chunks/3wmln2wlpfhrx.js",
+      "start": 148.09999999403954,
+      "transfer": 14229
+    },
+    {
+      "duration": 5.0999999940395355,
+      "encoded": 229074,
+      "path": "/pixel-town/preview-day.webp",
+      "start": 254.5,
+      "transfer": 229374
+    },
+    {
+      "duration": 32.5,
+      "encoded": 15086,
+      "path": "/favicon.ico",
+      "start": 325.59999999403954,
+      "transfer": 15386
+    },
+    {
+      "duration": 4.5,
+      "encoded": 9804,
+      "path": "/sounds/name.mp3",
+      "start": 431,
+      "transfer": 300
+    },
+    {
+      "duration": 0,
+      "encoded": 9701,
+      "path": "/_next/static/chunks/2c099agm7frje.js",
+      "start": 434.09999999403954,
+      "transfer": 0
+    },
+    {
+      "duration": 0,
+      "encoded": 316812,
+      "path": "/_next/static/chunks/1ggs7234i1i1o.js",
+      "start": 2581.2000000178814,
+      "transfer": 0
+    },
+    {
+      "duration": 29.799999982118607,
+      "encoded": 715098,
+      "path": "/pixel-town/optimized/backgrounds/day.webp",
+      "start": 2841.7000000178814,
+      "transfer": 715398
+    },
+    {
+      "duration": 15.299999982118608,
+      "encoded": 114740,
+      "path": "/pixel-town/optimized/characters/player-walk.webp",
+      "start": 2841.800000011921,
+      "transfer": 115040
+    },
+    {
+      "duration": 14.599999994039536,
+      "encoded": 23752,
+      "path": "/pixel-town/optimized/effects/matched/bookstore-door-interior-v1.webp",
+      "start": 2841.800000011921,
+      "transfer": 24052
+    },
+    {
+      "duration": 14.799999982118608,
+      "encoded": 17568,
+      "path": "/pixel-town/optimized/characters/player-idle.webp",
+      "start": 2841.800000011921,
+      "transfer": 17868
+    },
+    {
+      "duration": 22.69999998807907,
+      "encoded": 54368,
+      "path": "/pixel-town/optimized/ground/road-scene-strip.webp",
+      "start": 2841.9000000059605,
+      "transfer": 54668
+    },
+    {
+      "duration": 39.20000001788139,
+      "encoded": 917990,
+      "path": "/pixel-town/optimized/lianxu-street-trimmed.webp",
+      "start": 2842,
+      "transfer": 918290
+    },
+    {
+      "duration": 24.900000005960464,
+      "encoded": 95890,
+      "path": "/pixel-town/optimized/props/tree.webp",
+      "start": 2842.0999999940395,
+      "transfer": 96190
+    },
+    {
+      "duration": 24.299999982118607,
+      "encoded": 25118,
+      "path": "/pixel-town/optimized/props/street-lamp.webp",
+      "start": 2842.2000000178814,
+      "transfer": 25418
+    },
+    {
+      "duration": 24.299999982118607,
+      "encoded": 36826,
+      "path": "/pixel-town/optimized/props/bench.webp",
+      "start": 2842.300000011921,
+      "transfer": 37126
+    },
+    {
+      "duration": 31.80000001192093,
+      "encoded": 36460,
+      "path": "/pixel-town/optimized/props/flower-pot.webp",
+      "start": 2842.4000000059605,
+      "transfer": 36760
+    },
+    {
+      "duration": 32,
+      "encoded": 72772,
+      "path": "/pixel-town/optimized/props/bicycle.webp",
+      "start": 2842.4000000059605,
+      "transfer": 73072
+    },
+    {
+      "duration": 35.099999994039536,
+      "encoded": 17838,
+      "path": "/pixel-town/optimized/props/mailbox.webp",
+      "start": 2842.4000000059605,
+      "transfer": 18138
+    },
+    {
+      "duration": 35.099999994039536,
+      "encoded": 26078,
+      "path": "/pixel-town/optimized/props/signpost.webp",
+      "start": 2842.5,
+      "transfer": 26378
+    },
+    {
+      "duration": 35.099999994039536,
+      "encoded": 39726,
+      "path": "/pixel-town/optimized/props/cat.webp",
+      "start": 2842.5,
+      "transfer": 40026
+    }
+  ],
+  "timings": {
+    "assetsReady": 2940.5999999940395,
+    "createReady": 2967.5,
+    "createStarted": 2941,
+    "firstFrame": 2968.5999999940395,
+    "gameConstructed": 2618.5,
+    "gameStarted": 2607.5,
+    "importReady": 2607,
+    "importStarted": 2581,
+    "mounted": 2580.9000000059605,
+    "optionalReady": 3027.7000000178814,
+    "optionalStarted": 2973.4000000059605,
+    "preloadStarted": 2841.300000011921
+  }
+}

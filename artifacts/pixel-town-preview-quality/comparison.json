@@ -1,0 +1,234 @@
+{
+  "selectedEncoding": {
+    "format": "WebP VP8L",
+    "mode": "near-lossless",
+    "quality": 40,
+    "effort": 6,
+    "resize": false
+  },
+  "themes": [
+    {
+      "theme": "day",
+      "source": {
+        "path": "artifacts\\pixel-town-performance\\preview-day-source.png",
+        "bytes": 887423,
+        "sha256": "0bfa8f5820742227baacc6f8b650bb92d9892c3550ecc37dede7191776308132"
+      },
+      "old": {
+        "size": [
+          800,
+          240
+        ],
+        "bytes": 229074,
+        "encoding": "lossless WebP"
+      },
+      "candidates": [
+        {
+          "name": "lossless",
+          "size": [
+            1200,
+            360
+          ],
+          "bytes": 453228,
+          "maxRgbDelta": 0,
+          "meanRgbDelta": 0
+        },
+        {
+          "name": "q98",
+          "size": [
+            1200,
+            360
+          ],
+          "bytes": 150312,
+          "maxRgbDelta": 80,
+          "meanRgbDelta": 2.6468317901234566
+        },
+        {
+          "name": "q95",
+          "size": [
+            1200,
+            360
+          ],
+          "bytes": 121732,
+          "maxRgbDelta": 80,
+          "meanRgbDelta": 2.7543024691358027
+        },
+        {
+          "name": "q90",
+          "size": [
+            1200,
+            360
+          ],
+          "bytes": 92068,
+          "maxRgbDelta": 83,
+          "meanRgbDelta": 2.9951010802469136
+        },
+        {
+          "name": "near90",
+          "size": [
+            1200,
+            360
+          ],
+          "bytes": 382094,
+          "maxRgbDelta": 1,
+          "meanRgbDelta": 0.2651527777777778
+        },
+        {
+          "name": "near60",
+          "size": [
+            1200,
+            360
+          ],
+          "bytes": 322134,
+          "maxRgbDelta": 2,
+          "meanRgbDelta": 0.5089189814814814
+        },
+        {
+          "name": "near40",
+          "size": [
+            1200,
+            360
+          ],
+          "bytes": 281218,
+          "maxRgbDelta": 4,
+          "meanRgbDelta": 0.9555138888888889
+        }
+      ],
+      "selected": {
+        "name": "near40",
+        "size": [
+          1200,
+          360
+        ],
+        "bytes": 281218,
+        "maxRgbDelta": 4,
+        "meanRgbDelta": 0.9555138888888889
+      },
+      "increasePercent": 22.76
+    },
+    {
+      "theme": "night",
+      "source": {
+        "path": "artifacts\\pixel-town-performance\\preview-night-source.png",
+        "bytes": 830259,
+        "sha256": "1906428b18bd71cd84bf263919d7b2914a6aff6e319e98be802e103f8fe7049b"
+      },
+      "old": {
+        "size": [
+          800,
+          240
+        ],
+        "bytes": 211678,
+        "encoding": "lossless WebP"
+      },
+      "candidates": [
+        {
+          "name": "lossless",
+          "size": [
+            1200,
+            360
+          ],
+          "bytes": 413740,
+          "maxRgbDelta": 0,
+          "meanRgbDelta": 0
+        },
+        {
+          "name": "q98",
+          "size": [
+            1200,
+            360
+          ],
+          "bytes": 135690,
+          "maxRgbDelta": 110,
+          "meanRgbDelta": 2.0519398148148147
+        },
+        {
+          "name": "q95",
+          "size": [
+            1200,
+            360
+          ],
+          "bytes": 108562,
+          "maxRgbDelta": 111,
+          "meanRgbDelta": 2.1653503086419756
+        },
+        {
+          "name": "q90",
+          "size": [
+            1200,
+            360
+          ],
+          "bytes": 79838,
+          "maxRgbDelta": 108,
+          "meanRgbDelta": 2.405174382716049
+        },
+        {
+          "name": "near90",
+          "size": [
+            1200,
+            360
+          ],
+          "bytes": 345564,
+          "maxRgbDelta": 1,
+          "meanRgbDelta": 0.26227932098765433
+        },
+        {
+          "name": "near60",
+          "size": [
+            1200,
+            360
+          ],
+          "bytes": 292138,
+          "maxRgbDelta": 2,
+          "meanRgbDelta": 0.5014675925925927
+        },
+        {
+          "name": "near40",
+          "size": [
+            1200,
+            360
+          ],
+          "bytes": 256868,
+          "maxRgbDelta": 4,
+          "meanRgbDelta": 0.9345640432098765
+        }
+      ],
+      "selected": {
+        "name": "near40",
+        "size": [
+          1200,
+          360
+        ],
+        "bytes": 256868,
+        "maxRgbDelta": 4,
+        "meanRgbDelta": 0.9345640432098765
+      },
+      "increasePercent": 21.35
+    }
+  ],
+  "protectedFilesBefore": {
+    "features/pixel-town/pixel-town.tsx": "8ad3a2fe628c88a06d5ab7e9d00c8f987686f2ae633d9085d5d49a4b894efb20",
+    "features/pixel-town/load-town-resources.ts": "4ce2a4f6c06983c07f61c53a64d3ab906323137f556b662b9e008a95c18c8adf",
+    "features/pixel-town/pixel-town.module.css": "85687669cffdfe48a213c5fc40a17b215d59a6b4c17b466bdfdfd1cc923c88ba",
+    "features/pixel-town/town-motion.ts": "ebb4ca1e3f34a8e5dc00eb10fa5a1c4f39641295bbf0b8a1a033db76b4c495de",
+    "features/pixel-town/town-interaction.ts": "52237a9ee5d93d35dd211fb96131f9425c692223f8981653b603fabdae9a1b4f",
+    "features/pixel-town/use-town-theme.ts": "215af8f16d261a67a436b2d03a7290c5ecedb4bab5c7b7d79c4eeb723eac40cd",
+    "public/pixel-town/scene.json": "bb360609d9ccba123aa10d008da659877b8f3d338c5208778d17a3a38e02ae57"
+  },
+  "protectedFilesAfter": {
+    "features/pixel-town/pixel-town.tsx": "8ad3a2fe628c88a06d5ab7e9d00c8f987686f2ae633d9085d5d49a4b894efb20",
+    "features/pixel-town/load-town-resources.ts": "4ce2a4f6c06983c07f61c53a64d3ab906323137f556b662b9e008a95c18c8adf",
+    "features/pixel-town/pixel-town.module.css": "85687669cffdfe48a213c5fc40a17b215d59a6b4c17b466bdfdfd1cc923c88ba",
+    "features/pixel-town/town-motion.ts": "ebb4ca1e3f34a8e5dc00eb10fa5a1c4f39641295bbf0b8a1a033db76b4c495de",
+    "features/pixel-town/town-interaction.ts": "52237a9ee5d93d35dd211fb96131f9425c692223f8981653b603fabdae9a1b4f",
+    "features/pixel-town/use-town-theme.ts": "215af8f16d261a67a436b2d03a7290c5ecedb4bab5c7b7d79c4eeb723eac40cd",
+    "public/pixel-town/scene.json": "bb360609d9ccba123aa10d008da659877b8f3d338c5208778d17a3a38e02ae57"
+  },
+  "validation": {
+    "typeScript": "passed",
+    "productionBuild": "passed",
+    "browserCases": 4,
+    "protectedFilesUnchanged": true,
+    "sourcePngsUnchanged": true
+  }
+}

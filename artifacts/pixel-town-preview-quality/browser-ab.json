@@ -1,0 +1,274 @@
+[
+  {
+    "mobile": false,
+    "theme": "day",
+    "variant": "old",
+    "geometry": {
+      "preview": {
+        "x": 252,
+        "y": 88,
+        "width": 766,
+        "height": 229.796875,
+        "top": 88,
+        "right": 1018,
+        "bottom": 317.796875,
+        "left": 252
+      },
+      "viewport": {
+        "x": 252,
+        "y": 88,
+        "width": 766,
+        "height": 229.796875,
+        "top": 88,
+        "right": 1018,
+        "bottom": 317.796875,
+        "left": 252
+      },
+      "image": "url(\"http://localhost:3000/pixel-town/preview-day.webp\")",
+      "opacity": "1",
+      "ready": "false",
+      "theme": "day",
+      "scrollWidth": 1270,
+      "innerWidth": 1280
+    },
+    "screenshot": "desktop-day-old.png"
+  },
+  {
+    "mobile": false,
+    "theme": "day",
+    "variant": "near40",
+    "geometry": {
+      "preview": {
+        "x": 252,
+        "y": 88,
+        "width": 766,
+        "height": 229.796875,
+        "top": 88,
+        "right": 1018,
+        "bottom": 317.796875,
+        "left": 252
+      },
+      "viewport": {
+        "x": 252,
+        "y": 88,
+        "width": 766,
+        "height": 229.796875,
+        "top": 88,
+        "right": 1018,
+        "bottom": 317.796875,
+        "left": 252
+      },
+      "image": "url(\"http://localhost:3000/pixel-town/preview-day.webp\")",
+      "opacity": "1",
+      "ready": "false",
+      "theme": "day",
+      "scrollWidth": 1270,
+      "innerWidth": 1280
+    },
+    "screenshot": "desktop-day-near40.png"
+  },
+  {
+    "mobile": false,
+    "theme": "night",
+    "variant": "old",
+    "geometry": {
+      "preview": {
+        "x": 252,
+        "y": 88,
+        "width": 766,
+        "height": 229.796875,
+        "top": 88,
+        "right": 1018,
+        "bottom": 317.796875,
+        "left": 252
+      },
+      "viewport": {
+        "x": 252,
+        "y": 88,
+        "width": 766,
+        "height": 229.796875,
+        "top": 88,
+        "right": 1018,
+        "bottom": 317.796875,
+        "left": 252
+      },
+      "image": "url(\"http://localhost:3000/pixel-town/preview-night.webp\")",
+      "opacity": "1",
+      "ready": "false",
+      "theme": "night",
+      "scrollWidth": 1270,
+      "innerWidth": 1280
+    },
+    "screenshot": "desktop-night-old.png"
+  },
+  {
+    "mobile": false,
+    "theme": "night",
+    "variant": "near40",
+    "geometry": {
+      "preview": {
+        "x": 252,
+        "y": 88,
+        "width": 766,
+        "height": 229.796875,
+        "top": 88,
+        "right": 1018,
+        "bottom": 317.796875,
+        "left": 252
+      },
+      "viewport": {
+        "x": 252,
+        "y": 88,
+        "width": 766,
+        "height": 229.796875,
+        "top": 88,
+        "right": 1018,
+        "bottom": 317.796875,
+        "left": 252
+      },
+      "image": "url(\"http://localhost:3000/pixel-town/preview-night.webp\")",
+      "opacity": "1",
+      "ready": "false",
+      "theme": "night",
+      "scrollWidth": 1270,
+      "innerWidth": 1280
+    },
+    "screenshot": "desktop-night-near40.png"
+  },
+  {
+    "mobile": true,
+    "theme": "day",
+    "variant": "old",
+    "geometry": {
+      "preview": {
+        "x": -165,
+        "y": 80,
+        "width": 720,
+        "height": 216,
+        "top": 80,
+        "right": 555,
+        "bottom": 296,
+        "left": -165
+      },
+      "viewport": {
+        "x": 9,
+        "y": 80,
+        "width": 372,
+        "height": 216,
+        "top": 80,
+        "right": 381,
+        "bottom": 296,
+        "left": 9
+      },
+      "image": "url(\"http://localhost:3000/pixel-town/preview-day.webp\")",
+      "opacity": "1",
+      "ready": "false",
+      "theme": "day",
+      "scrollWidth": 390,
+      "innerWidth": 390
+    },
+    "screenshot": "mobile-day-old.png"
+  },
+  {
+    "mobile": true,
+    "theme": "day",
+    "variant": "near40",
+    "geometry": {
+      "preview": {
+        "x": -165,
+        "y": 80,
+        "width": 720,
+        "height": 216,
+        "top": 80,
+        "right": 555,
+        "bottom": 296,
+        "left": -165
+      },
+      "viewport": {
+        "x": 9,
+        "y": 80,
+        "width": 372,
+        "height": 216,
+        "top": 80,
+        "right": 381,
+        "bottom": 296,
+        "left": 9
+      },
+      "image": "url(\"http://localhost:3000/pixel-town/preview-day.webp\")",
+      "opacity": "1",
+      "ready": "false",
+      "theme": "day",
+      "scrollWidth": 390,
+      "innerWidth": 390
+    },
+    "screenshot": "mobile-day-near40.png"
+  },
+  {
+    "mobile": true,
+    "theme": "night",
+    "variant": "old",
+    "geometry": {
+      "preview": {
+        "x": -165,
+        "y": 80,
+        "width": 720,
+        "height": 216,
+        "top": 80,
+        "right": 555,
+        "bottom": 296,
+        "left": -165
+      },
+      "viewport": {
+        "x": 9,
+        "y": 80,
+        "width": 372,
+        "height": 216,
+        "top": 80,
+        "right": 381,
+        "bottom": 296,
+        "left": 9
+      },
+      "image": "url(\"http://localhost:3000/pixel-town/preview-night.webp\")",
+      "opacity": "1",
+      "ready": "false",
+      "theme": "night",
+      "scrollWidth": 390,
+      "innerWidth": 390
+    },
+    "screenshot": "mobile-night-old.png"
+  },
+  {
+    "mobile": true,
+    "theme": "night",
+    "variant": "near40",
+    "geometry": {
+      "preview": {
+        "x": -165,
+        "y": 80,
+        "width": 720,
+        "height": 216,
+        "top": 80,
+        "right": 555,
+        "bottom": 296,
+        "left": -165
+      },
+      "viewport": {
+        "x": 9,
+        "y": 80,
+        "width": 372,
+        "height": 216,
+        "top": 80,
+        "right": 381,
+        "bottom": 296,
+        "left": 9
+      },
+      "image": "url(\"http://localhost:3000/pixel-town/preview-night.webp\")",
+      "opacity": "1",
+      "ready": "false",
+      "theme": "night",
+      "scrollWidth": 390,
+      "innerWidth": 390
+    },
+    "screenshot": "mobile-night-near40.png"
+  }
+]

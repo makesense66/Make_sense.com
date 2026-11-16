@@ -1,0 +1,131 @@
+.scene {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 556 / 354;
+  overflow: hidden;
+  --mark-outline: color-mix(in oklab, var(--foreground) 28%, var(--background));
+  --mark-hatch: color-mix(in oklab, var(--foreground) 12%, var(--background));
+  color: var(--foreground);
+  user-select: none;
+}
+
+.rain {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  color: var(--muted-foreground, #71717a);
+}
+
+.frontRow {
+  opacity: 0.9;
+}
+
+.backRow {
+  z-index: 0;
+  bottom: 12%;
+  opacity: 0.45;
+}
+
+/* 雨滴容器与雨景等高，因此百分比位移跟随组件高度，而不是整屏高度。 */
+.drop {
+  position: absolute;
+  top: -100%;
+  left: var(--drop-x);
+  width: 15px;
+  height: 100%;
+  animation: rain-fall var(--drop-duration) linear infinite;
+  animation-delay: var(--drop-delay);
+}
+
+.backRow .drop {
+  right: var(--drop-x);
+  left: auto;
+}
+
+.stem {
+  position: absolute;
+  bottom: 0;
+  left: 7px;
+  width: 1px;
+  height: 24%;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    color-mix(in oklab, currentColor 65%, transparent)
+  );
+  animation: rain-stem var(--drop-duration) linear infinite;
+  animation-delay: var(--drop-delay);
+}
+
+.splat {
+  position: absolute;
+  bottom: -5px;
+  width: 15px;
+  height: 10px;
+  border-top: 2px dotted color-mix(in oklab, currentColor 60%, transparent);
+  border-radius: 50%;
+  opacity: 0;
+  transform: scale(0);
+  animation: rain-splat var(--drop-duration) linear infinite;
+  animation-delay: var(--drop-delay);
+}
+
+.mark {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+
+}
+
+@keyframes rain-fall {
+  0% {
+    transform: translateY(var(--drop-start));
+  }
+  75%,
+  100% {
+    transform: translateY(var(--drop-end));
+  }
+}
+
+@keyframes rain-stem {
+  0%,
+  65% {
+    opacity: 1;
+  }
+  75%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes rain-splat {
+  0%,
+  80% {
+    opacity: 1;
+    transform: scale(0);
+  }
+  90% {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.5);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rain {
+    display: none;
+  }
+
+  .drop,
+  .stem,
+  .splat {
+    animation: none;
+  }
+}

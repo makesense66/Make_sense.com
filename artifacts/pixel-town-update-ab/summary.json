@@ -1,0 +1,125 @@
+{
+  "groups": {
+    "A": {
+      "updateHz": 239.79688733673004,
+      "intervalMedianMs": 4.2,
+      "intervalP95Ms": 4.4,
+      "intervalP99Ms": 4.6,
+      "over16_7Percent": 0,
+      "over33_3Percent": 0,
+      "updateCalls": 2399,
+      "updateTotalMs": 120.20000004768372,
+      "updateMeanMs": 0.05006247398903945,
+      "mainTaskMs": 2851.781,
+      "layerizeSelfMs": 1146.1079999999993,
+      "styleSelfMs": 158.0610000000005,
+      "styleMetricsMs": 157.224,
+      "longTaskCount": 0,
+      "longestTaskMs": 0,
+      "layerCount": 4
+    },
+    "B": {
+      "updateHz": 239.93281881187676,
+      "intervalMedianMs": 4.2,
+      "intervalP95Ms": 4.4,
+      "intervalP99Ms": 4.6,
+      "over16_7Percent": 0,
+      "over33_3Percent": 0,
+      "updateCalls": 2400,
+      "updateTotalMs": 107.00000071525574,
+      "updateMeanMs": 0.04458333363135656,
+      "mainTaskMs": 2778.326,
+      "layerizeSelfMs": 1112.1080000000006,
+      "styleSelfMs": 165.45600000000022,
+      "styleMetricsMs": 164.24099999999999,
+      "longTaskCount": 0,
+      "longestTaskMs": 0,
+      "layerCount": 4
+    },
+    "C": {
+      "updateHz": 240.04238982701384,
+      "intervalMedianMs": 4.2,
+      "intervalP95Ms": 4.4,
+      "intervalP99Ms": 4.6,
+      "over16_7Percent": 0,
+      "over33_3Percent": 0,
+      "updateCalls": 2401,
+      "updateTotalMs": 50.499998927116394,
+      "updateMeanMs": 0.021032902510252558,
+      "mainTaskMs": 1503.9839999999997,
+      "layerizeSelfMs": 8.072999999999887,
+      "styleSelfMs": 0,
+      "styleMetricsMs": 0,
+      "longTaskCount": 0,
+      "longestTaskMs": 0,
+      "layerCount": 4
+    },
+    "D": {
+      "updateHz": 239.94961058406568,
+      "intervalMedianMs": 4.2,
+      "intervalP95Ms": 4.4,
+      "intervalP99Ms": 4.6,
+      "over16_7Percent": 0,
+      "over33_3Percent": 0,
+      "updateCalls": 2400,
+      "updateTotalMs": 118.4999988079071,
+      "updateMeanMs": 0.049374999503294624,
+      "mainTaskMs": 2946.4349999999995,
+      "layerizeSelfMs": 1143.4809999999993,
+      "styleSelfMs": 165.22600000000006,
+      "styleMetricsMs": 164.058,
+      "longTaskCount": 0,
+      "longestTaskMs": 0,
+      "layerCount": 4
+    }
+  },
+  "sourceFileCount": 150,
+  "sourceDifferences": [],
+  "validation": {
+    "samples": 12,
+    "allNoNetwork": true,
+    "allNoErrors": true,
+    "allSameRenderer": [
+      "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 Laptop GPU (0x00002D58) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    ],
+    "allOneCanvas": true
+  },
+  "metricNotes": {
+    "fps": "Scene.update arrival frequency, NOT GPU presentation FPS",
+    "frameIntervals": "successive performance.now timestamps at Scene.update entry; nearest rank percentiles; threshold comparisons rounded to 0.001 ms",
+    "updateTime": "instrumented synchronous inclusive wall time; includes called methods, excludes tick-array push; not CPU-profiler Self Time",
+    "mainTask": "CDP Performance TaskDuration delta, milliseconds; whole page renderer main thread",
+    "layerize": "main renderer trace event Layerize; Self Time subtracts recorded nested complete events",
+    "style": "trace UpdateLayoutTree Self Time; zero for C because no events AND CDP RecalcStyleDuration=0",
+    "longTasks": "PerformanceObserver longtask, >=50ms; no tasks does not prove GPU has no dropped frames",
+    "headless": "headless Chrome with hardware RTX 5070; actual presented FPS unavailable",
+    "drift": "runs 9-12 show elevated CPU times; do not attribute small A/B/D differences solely to experiment"
+  },
+  "finalChecks": {
+    "typeScript": "passed",
+    "lint": {
+      "errors": 0,
+      "existingWarnings": 8
+    },
+    "productionBuild": "passed",
+    "sourceFilesChecked": 150,
+    "sourceDifferences": [],
+    "runtimeRestored": {
+      "counts": {
+        "transform": 240,
+        "tabIndex": 720,
+        "dataset": 5
+      },
+      "experimentAbsent": true,
+      "canvases": 1,
+      "tabIndexValues": [
+        -1,
+        0,
+        0,
+        -1,
+        -1,
+        -1
+      ]
+    }
+  }
+}

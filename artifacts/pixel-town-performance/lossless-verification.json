@@ -1,0 +1,114 @@
+[
+  {
+    "path": "/pixel-town/optimized/lianxu-street-trimmed.webp",
+    "width": 2153,
+    "height": 417,
+    "visiblePixelDifferences": 0,
+    "alphaIdentical": true
+  },
+  {
+    "path": "/pixel-town/optimized/backgrounds/night.webp",
+    "width": 2048,
+    "height": 682,
+    "visiblePixelDifferences": 0,
+    "alphaIdentical": true
+  },
+  {
+    "path": "/pixel-town/optimized/backgrounds/day.webp",
+    "width": 2048,
+    "height": 682,
+    "visiblePixelDifferences": 0,
+    "alphaIdentical": true
+  },
+  {
+    "path": "/pixel-town/optimized/props/tree.webp",
+    "width": 339,
+    "height": 431,
+    "visiblePixelDifferences": 0,
+    "alphaIdentical": true
+  },
+  {
+    "path": "/pixel-town/optimized/characters/player-walk.webp",
+    "width": 768,
+    "height": 224,
+    "visiblePixelDifferences": 0,
+    "alphaIdentical": true
+  },
+  {
+    "path": "/pixel-town/optimized/props/bicycle.webp",
+    "width": 349,
+    "height": 242,
+    "visiblePixelDifferences": 0,
+    "alphaIdentical": true
+  },
+  {
+    "path": "/pixel-town/optimized/props/cat.webp",
+    "width": 241,
+    "height": 151,
+    "visiblePixelDifferences": 0,
+    "alphaIdentical": true
+  },
+  {
+    "path": "/pixel-town/optimized/props/bench.webp",
+    "width": 294,
+    "height": 183,
+    "visiblePixelDifferences": 0,
+    "alphaIdentical": true
+  },
+  {
+    "path": "/pixel-town/optimized/ground/road-scene-strip.webp",
+    "width": 2048,
+    "height": 42,
+    "visiblePixelDifferences": 0,
+    "alphaIdentical": true
+  },
+  {
+    "path": "/pixel-town/optimized/props/flower-pot.webp",
+    "width": 185,
+    "height": 196,
+    "visiblePixelDifferences": 0,
+    "alphaIdentical": true
+  },
+  {
+    "path": "/pixel-town/optimized/props/signpost.webp",
+    "width": 178,
+    "height": 341,
+    "visiblePixelDifferences": 0,
+    "alphaIdentical": true
+  },
+  {
+    "path": "/pixel-town/optimized/props/street-lamp.webp",
+    "width": 102,
+    "height": 430,
+    "visiblePixelDifferences": 0,
+    "alphaIdentical": true
+  },
+  {
+    "path": "/pixel-town/optimized/effects/matched/bookstore-door-interior-v1.webp",
+    "width": 160,
+    "height": 104,
+    "visiblePixelDifferences": 0,
+    "alphaIdentical": true
+  },
+  {
+    "path": "/pixel-town/optimized/props/mailbox.webp",
+    "width": 126,
+    "height": 211,
+    "visiblePixelDifferences": 0,
+    "alphaIdentical": true
+  },
+  {
+    "path": "/pixel-town/optimized/characters/player-idle.webp",
+    "width": 128,
+    "height": 224,
+    "visiblePixelDifferences": 0,
+    "alphaIdentical": true
+  },
+  {
+    "path": "/pixel-town/optimized/effects/moon.webp",
+    "width": 92,
+    "height": 108,
+    "visiblePixelDifferences": 0,
+    "alphaIdentical": true
+  }
+]

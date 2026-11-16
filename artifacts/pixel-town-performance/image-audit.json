@@ -1,0 +1,385 @@
+[
+  {
+    "path": "/pixel-town/lianxu-street-trimmed.png",
+    "bytes": 1943229,
+    "width": 2153,
+    "height": 417,
+    "alpha": true,
+    "losslessWebp": 917990,
+    "losslessPng": 1197321,
+    "references": [
+      "public/pixel-town/scene.json:12"
+    ],
+    "pngRgbaIdentical": true,
+    "webpVisiblePixelsIdentical": true,
+    "webpAlphaIdentical": true,
+    "optimizedPath": "/pixel-town/optimized/lianxu-street-trimmed.webp",
+    "optimizedBytes": 917990,
+    "used": true,
+    "firstFrame": "required"
+  },
+  {
+    "path": "/pixel-town/backgrounds/night.png",
+    "bytes": 1018979,
+    "width": 2048,
+    "height": 682,
+    "alpha": true,
+    "losslessWebp": 743586,
+    "losslessPng": 1003996,
+    "references": [
+      "features/pixel-town/pixel-town.tsx:203",
+      "features/pixel-town/pixel-town.tsx:368"
+    ],
+    "pngRgbaIdentical": true,
+    "webpVisiblePixelsIdentical": true,
+    "webpAlphaIdentical": true,
+    "optimizedPath": "/pixel-town/optimized/backgrounds/night.webp",
+    "optimizedBytes": 743586,
+    "used": true,
+    "firstFrame": "dark only; deferred in light"
+  },
+  {
+    "path": "/pixel-town/backgrounds/day.png",
+    "bytes": 975627,
+    "width": 2048,
+    "height": 682,
+    "alpha": true,
+    "losslessWebp": 715098,
+    "losslessPng": 958702,
+    "references": [
+      "public/pixel-town/scene.json:2"
+    ],
+    "pngRgbaIdentical": true,
+    "webpVisiblePixelsIdentical": true,
+    "webpAlphaIdentical": true,
+    "optimizedPath": "/pixel-town/optimized/backgrounds/day.webp",
+    "optimizedBytes": 715098,
+    "used": true,
+    "firstFrame": "light only; deferred in dark"
+  },
+  {
+    "path": "/pixel-town/props/tree.png",
+    "bytes": 209718,
+    "width": 339,
+    "height": 431,
+    "alpha": true,
+    "losslessWebp": 95890,
+    "losslessPng": 130061,
+    "references": [
+      "public/pixel-town/scene.json:26"
+    ],
+    "pngRgbaIdentical": true,
+    "webpVisiblePixelsIdentical": true,
+    "webpAlphaIdentical": true,
+    "optimizedPath": "/pixel-town/optimized/props/tree.webp",
+    "optimizedBytes": 95890,
+    "used": true,
+    "firstFrame": "required"
+  },
+  {
+    "path": "/pixel-town/characters/player-walk.png",
+    "bytes": 155632,
+    "width": 768,
+    "height": 224,
+    "alpha": true,
+    "losslessWebp": 114740,
+    "losslessPng": 155655,
+    "references": [
+      "features/pixel-town/town-motion.ts:11"
+    ],
+    "pngRgbaIdentical": true,
+    "webpVisiblePixelsIdentical": true,
+    "webpAlphaIdentical": true,
+    "optimizedPath": "/pixel-town/optimized/characters/player-walk.webp",
+    "optimizedBytes": 114740,
+    "used": true,
+    "firstFrame": "required"
+  },
+  {
+    "path": "/pixel-town/props/bicycle.png",
+    "bytes": 154040,
+    "width": 349,
+    "height": 242,
+    "alpha": true,
+    "losslessWebp": 72772,
+    "losslessPng": 112381,
+    "references": [
+      "public/pixel-town/scene.json:54"
+    ],
+    "pngRgbaIdentical": true,
+    "webpVisiblePixelsIdentical": true,
+    "webpAlphaIdentical": true,
+    "optimizedPath": "/pixel-town/optimized/props/bicycle.webp",
+    "optimizedBytes": 72772,
+    "used": true,
+    "firstFrame": "required"
+  },
+  {
+    "path": "/pixel-town/effects/lights/street-lamp.png",
+    "bytes": 126765,
+    "width": 315,
+    "height": 321,
+    "alpha": true,
+    "losslessWebp": 100472,
+    "losslessPng": 126820,
+    "references": [
+      "features/pixel-town/town-interaction.ts:76"
+    ],
+    "pngRgbaIdentical": true,
+    "webpVisiblePixelsIdentical": true,
+    "webpAlphaIdentical": true,
+    "optimizedPath": null,
+    "optimizedBytes": 0,
+    "used": false,
+    "firstFrame": "unused"
+  },
+  {
+    "path": "/pixel-town/effects/lights/window-wide.png",
+    "bytes": 95235,
+    "width": 383,
+    "height": 252,
+    "alpha": true,
+    "losslessWebp": 75616,
+    "losslessPng": 95040,
+    "references": [
+      "features/pixel-town/town-interaction.ts:79"
+    ],
+    "pngRgbaIdentical": true,
+    "webpVisiblePixelsIdentical": true,
+    "webpAlphaIdentical": true,
+    "optimizedPath": null,
+    "optimizedBytes": 0,
+    "used": false,
+    "firstFrame": "unused"
+  },
+  {
+    "path": "/pixel-town/effects/lights/light-cone.png",
+    "bytes": 89630,
+    "width": 294,
+    "height": 322,
+    "alpha": true,
+    "losslessWebp": 71044,
+    "losslessPng": 89455,
+    "references": [
+      "features/pixel-town/town-interaction.ts:77"
+    ],
+    "pngRgbaIdentical": true,
+    "webpVisiblePixelsIdentical": true,
+    "webpAlphaIdentical": true,
+    "optimizedPath": null,
+    "optimizedBytes": 0,
+    "used": false,
+    "firstFrame": "unused"
+  },
+  {
+    "path": "/pixel-town/effects/lights/window-small.png",
+    "bytes": 88839,
+    "width": 348,
+    "height": 252,
+    "alpha": true,
+    "losslessWebp": 70894,
+    "losslessPng": 88663,
+    "references": [
+      "features/pixel-town/town-interaction.ts:78"
+    ],
+    "pngRgbaIdentical": true,
+    "webpVisiblePixelsIdentical": true,
+    "webpAlphaIdentical": true,
+    "optimizedPath": null,
+    "optimizedBytes": 0,
+    "used": false,
+    "firstFrame": "unused"
+  },
+  {
+    "path": "/pixel-town/props/cat.png",
+    "bytes": 82811,
+    "width": 241,
+    "height": 151,
+    "alpha": true,
+    "losslessWebp": 39726,
+    "losslessPng": 52679,
+    "references": [
+      "public/pixel-town/scene.json:75"
+    ],
+    "pngRgbaIdentical": true,
+    "webpVisiblePixelsIdentical": true,
+    "webpAlphaIdentical": true,
+    "optimizedPath": "/pixel-town/optimized/props/cat.webp",
+    "optimizedBytes": 39726,
+    "used": true,
+    "firstFrame": "required"
+  },
+  {
+    "path": "/pixel-town/props/bench.png",
+    "bytes": 82563,
+    "width": 294,
+    "height": 183,
+    "alpha": true,
+    "losslessWebp": 36826,
+    "losslessPng": 49124,
+    "references": [
+      "public/pixel-town/scene.json:40"
+    ],
+    "pngRgbaIdentical": true,
+    "webpVisiblePixelsIdentical": true,
+    "webpAlphaIdentical": true,
+    "optimizedPath": "/pixel-town/optimized/props/bench.webp",
+    "optimizedBytes": 36826,
+    "used": true,
+    "firstFrame": "required"
+  },
+  {
+    "path": "/pixel-town/ground/road-scene-strip.png",
+    "bytes": 75206,
+    "width": 2048,
+    "height": 42,
+    "alpha": true,
+    "losslessWebp": 54368,
+    "losslessPng": 74779,
+    "references": [
+      "public/pixel-town/scene.json:5"
+    ],
+    "pngRgbaIdentical": true,
+    "webpVisiblePixelsIdentical": true,
+    "webpAlphaIdentical": true,
+    "optimizedPath": "/pixel-town/optimized/ground/road-scene-strip.webp",
+    "optimizedBytes": 54368,
+    "used": true,
+    "firstFrame": "required"
+  },
+  {
+    "path": "/pixel-town/props/flower-pot.png",
+    "bytes": 74100,
+    "width": 185,
+    "height": 196,
+    "alpha": true,
+    "losslessWebp": 36460,
+    "losslessPng": 47323,
+    "references": [
+      "public/pixel-town/scene.json:47"
+    ],
+    "pngRgbaIdentical": true,
+    "webpVisiblePixelsIdentical": true,
+    "webpAlphaIdentical": true,
+    "optimizedPath": "/pixel-town/optimized/props/flower-pot.webp",
+    "optimizedBytes": 36460,
+    "used": true,
+    "firstFrame": "required"
+  },
+  {
+    "path": "/pixel-town/props/signpost.png",
+    "bytes": 59583,
+    "width": 178,
+    "height": 341,
+    "alpha": true,
+    "losslessWebp": 26078,
+    "losslessPng": 39857,
+    "references": [
+      "public/pixel-town/scene.json:68"
+    ],
+    "pngRgbaIdentical": true,
+    "webpVisiblePixelsIdentical": true,
+    "webpAlphaIdentical": true,
+    "optimizedPath": "/pixel-town/optimized/props/signpost.webp",
+    "optimizedBytes": 26078,
+    "used": true,
+    "firstFrame": "required"
+  },
+  {
+    "path": "/pixel-town/props/street-lamp.png",
+    "bytes": 56570,
+    "width": 102,
+    "height": 430,
+    "alpha": true,
+    "losslessWebp": 25118,
+    "losslessPng": 36297,
+    "references": [
+      "public/pixel-town/scene.json:33"
+    ],
+    "pngRgbaIdentical": true,
+    "webpVisiblePixelsIdentical": true,
+    "webpAlphaIdentical": true,
+    "optimizedPath": "/pixel-town/optimized/props/street-lamp.webp",
+    "optimizedBytes": 25118,
+    "used": true,
+    "firstFrame": "required"
+  },
+  {
+    "path": "/pixel-town/effects/matched/bookstore-door-interior-v1.png",
+    "bytes": 47508,
+    "width": 160,
+    "height": 104,
+    "alpha": true,
+    "losslessWebp": 23752,
+    "losslessPng": 31370,
+    "references": [
+      "features/pixel-town/pixel-town.tsx:393"
+    ],
+    "pngRgbaIdentical": true,
+    "webpVisiblePixelsIdentical": true,
+    "webpAlphaIdentical": true,
+    "optimizedPath": "/pixel-town/optimized/effects/matched/bookstore-door-interior-v1.webp",
+    "optimizedBytes": 23752,
+    "used": true,
+    "firstFrame": "eager for immediate interactions"
+  },
+  {
+    "path": "/pixel-town/props/mailbox.png",
+    "bytes": 39884,
+    "width": 126,
+    "height": 211,
+    "alpha": true,
+    "losslessWebp": 17838,
+    "losslessPng": 23454,
+    "references": [
+      "public/pixel-town/scene.json:61"
+    ],
+    "pngRgbaIdentical": true,
+    "webpVisiblePixelsIdentical": true,
+    "webpAlphaIdentical": true,
+    "optimizedPath": "/pixel-town/optimized/props/mailbox.webp",
+    "optimizedBytes": 17838,
+    "used": true,
+    "firstFrame": "required"
+  },
+  {
+    "path": "/pixel-town/characters/player-idle.png",
+    "bytes": 22755,
+    "width": 128,
+    "height": 224,
+    "alpha": true,
+    "losslessWebp": 17568,
+    "losslessPng": 22789,
+    "references": [
+      "features/pixel-town/pixel-town.tsx:388"
+    ],
+    "pngRgbaIdentical": true,
+    "webpVisiblePixelsIdentical": true,
+    "webpAlphaIdentical": true,
+    "optimizedPath": "/pixel-town/optimized/characters/player-idle.webp",
+    "optimizedBytes": 17568,
+    "used": true,
+    "firstFrame": "eager for immediate interactions"
+  },
+  {
+    "path": "/pixel-town/effects/moon.png",
+    "bytes": 8869,
+    "width": 92,
+    "height": 108,
+    "alpha": true,
+    "losslessWebp": 7794,
+    "losslessPng": 8865,
+    "references": [
+      "features/pixel-town/pixel-town.tsx:204",
+      "features/pixel-town/pixel-town.tsx:375",
+      "features/pixel-town/town-interaction.ts:75"
+    ],
+    "pngRgbaIdentical": true,
+    "webpVisiblePixelsIdentical": true,
+    "webpAlphaIdentical": true,
+    "optimizedPath": "/pixel-town/optimized/effects/moon.webp",
+    "optimizedBytes": 7794,
+    "used": true,
+    "firstFrame": "dark only; deferred in light"
+  }
+]

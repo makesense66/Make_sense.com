@@ -1,0 +1,21 @@
+path	dimensions	before_bytes	runtime_after_bytes	classification
+/pixel-town/lianxu-street-trimmed.png	2153x417	1943229	917990	required
+/pixel-town/backgrounds/night.png	2048x682	1018979	743586	dark only; deferred in light
+/pixel-town/backgrounds/day.png	2048x682	975627	715098	light only; deferred in dark
+/pixel-town/props/tree.png	339x431	209718	95890	required
+/pixel-town/characters/player-walk.png	768x224	155632	114740	required
+/pixel-town/props/bicycle.png	349x242	154040	72772	required
+/pixel-town/effects/lights/street-lamp.png	315x321	126765	0	unused
+/pixel-town/effects/lights/window-wide.png	383x252	95235	0	unused
+/pixel-town/effects/lights/light-cone.png	294x322	89630	0	unused
+/pixel-town/effects/lights/window-small.png	348x252	88839	0	unused
+/pixel-town/props/cat.png	241x151	82811	39726	required
+/pixel-town/props/bench.png	294x183	82563	36826	required
+/pixel-town/ground/road-scene-strip.png	2048x42	75206	54368	required
+/pixel-town/props/flower-pot.png	185x196	74100	36460	required
+/pixel-town/props/signpost.png	178x341	59583	26078	required
+/pixel-town/props/street-lamp.png	102x430	56570	25118	required
+/pixel-town/effects/matched/bookstore-door-interior-v1.png	160x104	47508	23752	eager for immediate interactions
+/pixel-town/props/mailbox.png	126x211	39884	17838	required
+/pixel-town/characters/player-idle.png	128x224	22755	17568	eager for immediate interactions
+/pixel-town/effects/moon.png	92x108	8869	7794	dark only; deferred in light

@@ -1,0 +1,23 @@
+[
+  "/pixel-town/backgrounds/day.png",
+  "/pixel-town/ground/road-scene-strip.png",
+  "/pixel-town/lianxu-street-trimmed.png",
+  "/pixel-town/props/tree.png",
+  "/pixel-town/props/street-lamp.png",
+  "/pixel-town/props/bench.png",
+  "/pixel-town/props/flower-pot.png",
+  "/pixel-town/props/bicycle.png",
+  "/pixel-town/props/mailbox.png",
+  "/pixel-town/props/signpost.png",
+  "/pixel-town/props/cat.png",
+  "/pixel-town/backgrounds/night.png",
+  "/pixel-town/characters/player-walk.png",
+  "/pixel-town/characters/player-idle.png",
+  "/pixel-town/effects/matched/bookstore-door-interior-v1.png",
+  "/pixel-town/effects/moon.png",
+  "/pixel-town/effects/lights/street-lamp.png",
+  "/pixel-town/effects/lights/light-cone.png",
+  "/pixel-town/effects/lights/window-small.png",
+  "/pixel-town/effects/lights/window-wide.png",
+  "/pixel-town/scene.json"
+]

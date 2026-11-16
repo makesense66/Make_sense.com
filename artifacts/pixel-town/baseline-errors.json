@@ -1,0 +1,32 @@
+[
+  {
+    "level": "error",
+    "message": "Maximum update depth exceeded. This can happen when a component calls setState inside useEffect, but useEffect either doesn't have a dependency array, or one of the dependencies changes on every render.",
+    "timestamp": "2026-11-12T11:16:34.015Z",
+    "url": "http://127.0.0.1:3100/_next/static/chunks/0-py_next_dist_02tsb2h980p0b._.js"
+  },
+  {
+    "level": "error",
+    "message": "Maximum update depth exceeded. This can happen when a component calls setState inside useEffect, but useEffect either doesn't have a dependency array, or one of the dependencies changes on every render.",
+    "timestamp": "2026-11-12T11:16:35.052Z",
+    "url": "http://127.0.0.1:3100/_next/static/chunks/0-py_next_dist_02tsb2h980p0b._.js"
+  },
+  {
+    "level": "error",
+    "message": "Maximum update depth exceeded. This can happen when a component calls setState inside useEffect, but useEffect either doesn't have a dependency array, or one of the dependencies changes on every render.",
+    "timestamp": "2026-11-12T11:16:36.270Z",
+    "url": "http://127.0.0.1:3100/_next/static/chunks/0-py_next_dist_02tsb2h980p0b._.js"
+  },
+  {
+    "level": "error",
+    "message": "Maximum update depth exceeded. This can happen when a component calls setState inside useEffect, but useEffect either doesn't have a dependency array, or one of the dependencies changes on every render.",
+    "timestamp": "2026-11-12T11:16:37.781Z",
+    "url": "http://127.0.0.1:3100/_next/static/chunks/0-py_next_dist_02tsb2h980p0b._.js"
+  },
+  {
+    "level": "error",
+    "message": "Maximum update depth exceeded. This can happen when a component calls setState inside useEffect, but useEffect either doesn't have a dependency array, or one of the dependencies changes on every render.",
+    "timestamp": "2026-11-12T11:16:39.236Z",
+    "url": "http://127.0.0.1:3100/_next/static/chunks/0-py_next_dist_02tsb2h980p0b._.js"
+  }
+]

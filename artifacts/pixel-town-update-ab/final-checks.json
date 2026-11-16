@@ -1,0 +1,27 @@
+{
+  "typeScript": "passed",
+  "lint": {
+    "errors": 0,
+    "existingWarnings": 8
+  },
+  "productionBuild": "passed",
+  "sourceFilesChecked": 150,
+  "sourceDifferences": [],
+  "runtimeRestored": {
+    "counts": {
+      "transform": 240,
+      "tabIndex": 720,
+      "dataset": 5
+    },
+    "experimentAbsent": true,
+    "canvases": 1,
+    "tabIndexValues": [
+      -1,
+      0,
+      0,
+      -1,
+      -1,
+      -1
+    ]
+  }
+}

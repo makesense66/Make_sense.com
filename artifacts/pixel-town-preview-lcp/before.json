@@ -1,0 +1,1044 @@
+[
+  {
+    "scenario": {
+      "saved": "light",
+      "system": "light",
+      "sample": 1
+    },
+    "data": {
+      "lcp": [
+        {
+          "time": 536,
+          "render": 536,
+          "load": 0,
+          "url": "",
+          "size": 3895,
+          "element": "-translate-y-px text-[2rem]/none font-medium tracking-tight"
+        },
+        {
+          "time": 1296,
+          "render": 1296,
+          "load": 1279.3000000715256,
+          "url": "http://localhost:3000/avatar.jpg",
+          "size": 25567,
+          "element": "size-full rounded-[inherit] object-cover block select-none"
+        },
+        {
+          "time": 2120,
+          "render": 2120,
+          "load": 2099.2000000476837,
+          "url": "http://localhost:3000/pixel-town/preview-day.webp",
+          "size": 176024,
+          "element": "hmxMRa_preview"
+        }
+      ],
+      "cls": [
+        {
+          "time": 2055.8000000715256,
+          "value": 0.0007261847190361047
+        }
+      ],
+      "themes": [
+        {
+          "theme": "light",
+          "time": 316.2000000476837
+        }
+      ],
+      "theme": "light",
+      "links": [
+        {
+          "href": "/avatar.jpg",
+          "priority": "auto"
+        }
+      ],
+      "preview": {
+        "image": "url(\"http://localhost:3000/pixel-town/preview-day.webp\")",
+        "bounds": {
+          "x": 252,
+          "y": 88,
+          "width": 766,
+          "height": 229.796875,
+          "top": 88,
+          "right": 1018,
+          "bottom": 317.796875,
+          "left": 252
+        },
+        "ready": "false"
+      },
+      "firstFrame": "{\"mounted\":2058.3000000715256,\"importStarted\":2058.399999976158,\"importReady\":2974.8000000715256,\"gameStarted\":2975.399999976158,\"gameConstructed\":2997,\"preloadStarted\":3398.100000023842}",
+      "navigation": {
+        "responseStart": 82,
+        "responseEnd": 185.30000007152557
+      },
+      "resources": [
+        {
+          "url": "http://localhost:3000/pixel-town/preview-day.webp",
+          "start": 329.39999997615814,
+          "request": 591.1000000238419,
+          "response": 671.2000000476837,
+          "end": 2098,
+          "transfer": 281518,
+          "encoded": 281218
+        }
+      ]
+    },
+    "network": [
+      {
+        "id": "37148.62",
+        "url": "http://localhost:3000/pixel-town/preview-day.webp",
+        "initialPriority": "Low",
+        "initiator": "parser",
+        "initiatorUrl": "http://localhost:3000/_next/static/chunks/203rh8xvpae5y.css",
+        "status": 200,
+        "diskCache": false,
+        "serviceWorker": false,
+        "changes": [
+          {
+            "priority": "High",
+            "timestamp": 570722.119247
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "scenario": {
+      "saved": "light",
+      "system": "light",
+      "sample": 2
+    },
+    "data": {
+      "lcp": [
+        {
+          "time": 496,
+          "render": 496,
+          "load": 0,
+          "url": "",
+          "size": 3895,
+          "element": "-translate-y-px text-[2rem]/none font-medium tracking-tight"
+        },
+        {
+          "time": 1188,
+          "render": 1188,
+          "load": 1175.2999999523163,
+          "url": "http://localhost:3000/avatar.jpg",
+          "size": 25567,
+          "element": "size-full rounded-[inherit] object-cover block select-none"
+        },
+        {
+          "time": 2012,
+          "render": 2012,
+          "load": 2001.7999999523163,
+          "url": "http://localhost:3000/pixel-town/preview-day.webp",
+          "size": 176024,
+          "element": "hmxMRa_preview"
+        }
+      ],
+      "cls": [
+        {
+          "time": 1941.2999999523163,
+          "value": 0.0007261847190361047
+        }
+      ],
+      "themes": [
+        {
+          "theme": "light",
+          "time": 306.7999999523163
+        }
+      ],
+      "theme": "light",
+      "links": [
+        {
+          "href": "/avatar.jpg",
+          "priority": "auto"
+        }
+      ],
+      "preview": {
+        "image": "url(\"http://localhost:3000/pixel-town/preview-day.webp\")",
+        "bounds": {
+          "x": 252,
+          "y": 88,
+          "width": 766,
+          "height": 229.796875,
+          "top": 88,
+          "right": 1018,
+          "bottom": 317.796875,
+          "left": 252
+        },
+        "ready": "false"
+      },
+      "firstFrame": "{\"mounted\":1944.2999999523163,\"importStarted\":1944.2999999523163,\"importReady\":2796.7999999523163,\"gameStarted\":2797.2000000476837,\"gameConstructed\":2813.600000023842,\"preloadStarted\":2875.399999976158}",
+      "navigation": {
+        "responseStart": 81.89999997615814,
+        "responseEnd": 180.70000004768372
+      },
+      "resources": [
+        {
+          "url": "http://localhost:3000/pixel-town/preview-day.webp",
+          "start": 316.2999999523163,
+          "request": 602.6000000238419,
+          "response": 682.7000000476837,
+          "end": 2001.2999999523163,
+          "transfer": 281518,
+          "encoded": 281218
+        }
+      ]
+    },
+    "network": [
+      {
+        "id": "20516.62",
+        "url": "http://localhost:3000/pixel-town/preview-day.webp",
+        "initialPriority": "Low",
+        "initiator": "parser",
+        "initiatorUrl": "http://localhost:3000/_next/static/chunks/203rh8xvpae5y.css",
+        "status": 200,
+        "diskCache": false,
+        "serviceWorker": false,
+        "changes": [
+          {
+            "priority": "High",
+            "timestamp": 570728.329716
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "scenario": {
+      "saved": "light",
+      "system": "light",
+      "sample": 3
+    },
+    "data": {
+      "lcp": [
+        {
+          "time": 516,
+          "render": 516,
+          "load": 0,
+          "url": "",
+          "size": 3895,
+          "element": "-translate-y-px text-[2rem]/none font-medium tracking-tight"
+        },
+        {
+          "time": 1192,
+          "render": 1192,
+          "load": 1179.7999999523163,
+          "url": "http://localhost:3000/avatar.jpg",
+          "size": 25567,
+          "element": "size-full rounded-[inherit] object-cover block select-none"
+        },
+        {
+          "time": 2052,
+          "render": 2052,
+          "load": 2038.0999999046326,
+          "url": "http://localhost:3000/pixel-town/preview-day.webp",
+          "size": 176024,
+          "element": "hmxMRa_preview"
+        }
+      ],
+      "cls": [
+        {
+          "time": 503.1999999284744,
+          "value": 0.00002295716049765433
+        },
+        {
+          "time": 1987.1999999284744,
+          "value": 0.0007261847190361047
+        }
+      ],
+      "themes": [
+        {
+          "theme": "light",
+          "time": 318.5
+        }
+      ],
+      "theme": "light",
+      "links": [
+        {
+          "href": "/avatar.jpg",
+          "priority": "auto"
+        }
+      ],
+      "preview": {
+        "image": "url(\"http://localhost:3000/pixel-town/preview-day.webp\")",
+        "bounds": {
+          "x": 252,
+          "y": 88,
+          "width": 766,
+          "height": 229.796875,
+          "top": 88,
+          "right": 1018,
+          "bottom": 317.796875,
+          "left": 252
+        },
+        "ready": "false"
+      },
+      "firstFrame": "{\"mounted\":1990.1999999284744,\"importStarted\":1990.1999999284744,\"importReady\":2793.5,\"gameStarted\":2794,\"gameConstructed\":2809,\"preloadStarted\":2865.6999999284744}",
+      "navigation": {
+        "responseStart": 81.5,
+        "responseEnd": 175.39999997615814
+      },
+      "resources": [
+        {
+          "url": "http://localhost:3000/pixel-town/preview-day.webp",
+          "start": 328.2999999523163,
+          "request": 615.5999999046326,
+          "response": 695.6999999284744,
+          "end": 2037.2999999523163,
+          "transfer": 281518,
+          "encoded": 281218
+        }
+      ]
+    },
+    "network": [
+      {
+        "id": "51212.62",
+        "url": "http://localhost:3000/pixel-town/preview-day.webp",
+        "initialPriority": "Low",
+        "initiator": "parser",
+        "initiatorUrl": "http://localhost:3000/_next/static/chunks/203rh8xvpae5y.css",
+        "status": 200,
+        "diskCache": false,
+        "serviceWorker": false,
+        "changes": [
+          {
+            "priority": "High",
+            "timestamp": 570734.543911
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "scenario": {
+      "saved": "dark",
+      "system": "dark",
+      "sample": 1
+    },
+    "data": {
+      "lcp": [
+        {
+          "time": 512,
+          "render": 512,
+          "load": 0,
+          "url": "",
+          "size": 3895,
+          "element": "-translate-y-px text-[2rem]/none font-medium tracking-tight"
+        },
+        {
+          "time": 1216,
+          "render": 1216,
+          "load": 1199.8999999761581,
+          "url": "http://localhost:3000/avatar.jpg",
+          "size": 25567,
+          "element": "size-full rounded-[inherit] object-cover block select-none"
+        },
+        {
+          "time": 1964,
+          "render": 1964,
+          "load": 1951.5,
+          "url": "http://localhost:3000/pixel-town/preview-night.webp",
+          "size": 176024,
+          "element": "hmxMRa_preview"
+        }
+      ],
+      "cls": [
+        {
+          "time": 1964.5,
+          "value": 0.0007261847190361047
+        }
+      ],
+      "themes": [
+        {
+          "theme": "dark",
+          "time": 302.60000002384186
+        }
+      ],
+      "theme": "dark",
+      "links": [
+        {
+          "href": "/avatar.jpg",
+          "priority": "auto"
+        }
+      ],
+      "preview": {
+        "image": "url(\"http://localhost:3000/pixel-town/preview-night.webp\")",
+        "bounds": {
+          "x": 252,
+          "y": 88,
+          "width": 766,
+          "height": 229.796875,
+          "top": 88,
+          "right": 1018,
+          "bottom": 317.796875,
+          "left": 252
+        },
+        "ready": "false"
+      },
+      "firstFrame": "{\"mounted\":1960.7999999523163,\"importStarted\":1960.7999999523163,\"importReady\":2808.399999976158,\"gameStarted\":2808.7999999523163,\"gameConstructed\":2822,\"preloadStarted\":2878.7999999523163}",
+      "navigation": {
+        "responseStart": 81.5,
+        "responseEnd": 175
+      },
+      "resources": [
+        {
+          "url": "http://localhost:3000/pixel-town/preview-night.webp",
+          "start": 312.2000000476837,
+          "request": 595.8999999761581,
+          "response": 675.8999999761581,
+          "end": 1950.8999999761581,
+          "transfer": 257168,
+          "encoded": 256868
+        }
+      ]
+    },
+    "network": [
+      {
+        "id": "17156.62",
+        "url": "http://localhost:3000/pixel-town/preview-night.webp",
+        "initialPriority": "Low",
+        "initiator": "parser",
+        "initiatorUrl": "http://localhost:3000/_next/static/chunks/203rh8xvpae5y.css",
+        "status": 200,
+        "diskCache": false,
+        "serviceWorker": false,
+        "changes": [
+          {
+            "priority": "High",
+            "timestamp": 570740.740318
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "scenario": {
+      "saved": "dark",
+      "system": "dark",
+      "sample": 2
+    },
+    "data": {
+      "lcp": [
+        {
+          "time": 524,
+          "render": 524,
+          "load": 0,
+          "url": "",
+          "size": 3895,
+          "element": "-translate-y-px text-[2rem]/none font-medium tracking-tight"
+        },
+        {
+          "time": 1224,
+          "render": 1224,
+          "load": 1207.1999999284744,
+          "url": "http://localhost:3000/avatar.jpg",
+          "size": 25567,
+          "element": "size-full rounded-[inherit] object-cover block select-none"
+        },
+        {
+          "time": 1996,
+          "render": 1996,
+          "load": 1980.0999999046326,
+          "url": "http://localhost:3000/pixel-town/preview-night.webp",
+          "size": 176024,
+          "element": "hmxMRa_preview"
+        }
+      ],
+      "cls": [
+        {
+          "time": 505.5,
+          "value": 0.00002295716049765433
+        },
+        {
+          "time": 1945.2999999523163,
+          "value": 0.0007261847190361047
+        }
+      ],
+      "themes": [
+        {
+          "theme": "dark",
+          "time": 317.59999990463257
+        }
+      ],
+      "theme": "dark",
+      "links": [
+        {
+          "href": "/avatar.jpg",
+          "priority": "auto"
+        }
+      ],
+      "preview": {
+        "image": "url(\"http://localhost:3000/pixel-town/preview-night.webp\")",
+        "bounds": {
+          "x": 252,
+          "y": 88,
+          "width": 766,
+          "height": 229.796875,
+          "top": 88,
+          "right": 1018,
+          "bottom": 317.796875,
+          "left": 252
+        },
+        "ready": "false"
+      },
+      "firstFrame": "{\"mounted\":1947.7999999523163,\"importStarted\":1947.7999999523163,\"importReady\":2737.0999999046326,\"gameStarted\":2737.5999999046326,\"gameConstructed\":2752.0999999046326,\"preloadStarted\":2811.899999976158}",
+      "navigation": {
+        "responseStart": 81.59999990463257,
+        "responseEnd": 175.19999992847443
+      },
+      "resources": [
+        {
+          "url": "http://localhost:3000/pixel-town/preview-night.webp",
+          "start": 326.59999990463257,
+          "request": 593.7999999523163,
+          "response": 673.8999999761581,
+          "end": 1979.3999999761581,
+          "transfer": 257168,
+          "encoded": 256868
+        }
+      ]
+    },
+    "network": [
+      {
+        "id": "50428.62",
+        "url": "http://localhost:3000/pixel-town/preview-night.webp",
+        "initialPriority": "Low",
+        "initiator": "parser",
+        "initiatorUrl": "http://localhost:3000/_next/static/chunks/203rh8xvpae5y.css",
+        "status": 200,
+        "diskCache": false,
+        "serviceWorker": false,
+        "changes": [
+          {
+            "priority": "High",
+            "timestamp": 570746.971845
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "scenario": {
+      "saved": "dark",
+      "system": "dark",
+      "sample": 3
+    },
+    "data": {
+      "lcp": [
+        {
+          "time": 524,
+          "render": 524,
+          "load": 0,
+          "url": "",
+          "size": 3895,
+          "element": "-translate-y-px text-[2rem]/none font-medium tracking-tight"
+        },
+        {
+          "time": 1232,
+          "render": 1232,
+          "load": 1220.3999999761581,
+          "url": "http://localhost:3000/avatar.jpg",
+          "size": 25567,
+          "element": "size-full rounded-[inherit] object-cover block select-none"
+        },
+        {
+          "time": 1980,
+          "render": 1980,
+          "load": 1964.6000000238419,
+          "url": "http://localhost:3000/pixel-town/preview-night.webp",
+          "size": 176024,
+          "element": "hmxMRa_preview"
+        }
+      ],
+      "cls": [
+        {
+          "time": 1958.6000000238419,
+          "value": 0.0007261847190361047
+        }
+      ],
+      "themes": [
+        {
+          "theme": "dark",
+          "time": 315.6999999284744
+        }
+      ],
+      "theme": "dark",
+      "links": [
+        {
+          "href": "/avatar.jpg",
+          "priority": "auto"
+        }
+      ],
+      "preview": {
+        "image": "url(\"http://localhost:3000/pixel-town/preview-night.webp\")",
+        "bounds": {
+          "x": 252,
+          "y": 88,
+          "width": 766,
+          "height": 229.796875,
+          "top": 88,
+          "right": 1018,
+          "bottom": 317.796875,
+          "left": 252
+        },
+        "ready": "false"
+      },
+      "firstFrame": "{\"mounted\":1961.7999999523163,\"importStarted\":1961.7999999523163,\"importReady\":2733.600000023842,\"gameStarted\":2734.100000023842,\"gameConstructed\":2748.6999999284744,\"preloadStarted\":2804.600000023842}",
+      "navigation": {
+        "responseStart": 83.19999992847443,
+        "responseEnd": 191
+      },
+      "resources": [
+        {
+          "url": "http://localhost:3000/pixel-town/preview-night.webp",
+          "start": 330.6999999284744,
+          "request": 610.1999999284744,
+          "response": 690.2999999523163,
+          "end": 1962.8999999761581,
+          "transfer": 257168,
+          "encoded": 256868
+        }
+      ]
+    },
+    "network": [
+      {
+        "id": "29096.62",
+        "url": "http://localhost:3000/pixel-town/preview-night.webp",
+        "initialPriority": "Low",
+        "initiator": "parser",
+        "initiatorUrl": "http://localhost:3000/_next/static/chunks/203rh8xvpae5y.css",
+        "status": 200,
+        "diskCache": false,
+        "serviceWorker": false,
+        "changes": [
+          {
+            "priority": "High",
+            "timestamp": 570753.213832
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "scenario": {
+      "saved": "dark",
+      "system": "light",
+      "sample": 1
+    },
+    "data": {
+      "lcp": [
+        {
+          "time": 504,
+          "render": 504,
+          "load": 0,
+          "url": "",
+          "size": 3895,
+          "element": "-translate-y-px text-[2rem]/none font-medium tracking-tight"
+        },
+        {
+          "time": 1188,
+          "render": 1188,
+          "load": 1174.3999999761581,
+          "url": "http://localhost:3000/avatar.jpg",
+          "size": 25567,
+          "element": "size-full rounded-[inherit] object-cover block select-none"
+        },
+        {
+          "time": 1992,
+          "render": 1992,
+          "load": 1969.1000000238419,
+          "url": "http://localhost:3000/pixel-town/preview-night.webp",
+          "size": 176024,
+          "element": "hmxMRa_preview"
+        }
+      ],
+      "cls": [
+        {
+          "time": 1939.8999999761581,
+          "value": 0.0007261847190361047
+        }
+      ],
+      "themes": [
+        {
+          "theme": "dark",
+          "time": 304
+        }
+      ],
+      "theme": "dark",
+      "links": [
+        {
+          "href": "/avatar.jpg",
+          "priority": "auto"
+        }
+      ],
+      "preview": {
+        "image": "url(\"http://localhost:3000/pixel-town/preview-night.webp\")",
+        "bounds": {
+          "x": 252,
+          "y": 88,
+          "width": 766,
+          "height": 229.796875,
+          "top": 88,
+          "right": 1018,
+          "bottom": 317.796875,
+          "left": 252
+        },
+        "ready": "false"
+      },
+      "firstFrame": "{\"mounted\":1922.3999999761581,\"importStarted\":1922.5,\"importReady\":2710.100000023842,\"gameStarted\":2710.600000023842,\"gameConstructed\":2724.899999976158,\"preloadStarted\":2781.5}",
+      "navigation": {
+        "responseStart": 81.5,
+        "responseEnd": 177.20000004768372
+      },
+      "resources": [
+        {
+          "url": "http://localhost:3000/pixel-town/preview-night.webp",
+          "start": 315.10000002384186,
+          "request": 598.1000000238419,
+          "response": 678.3000000715256,
+          "end": 1968.3000000715256,
+          "transfer": 257168,
+          "encoded": 256868
+        }
+      ]
+    },
+    "network": [
+      {
+        "id": "27924.62",
+        "url": "http://localhost:3000/pixel-town/preview-night.webp",
+        "initialPriority": "Low",
+        "initiator": "parser",
+        "initiatorUrl": "http://localhost:3000/_next/static/chunks/203rh8xvpae5y.css",
+        "status": 200,
+        "diskCache": false,
+        "serviceWorker": false,
+        "changes": [
+          {
+            "priority": "High",
+            "timestamp": 570759.399452
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "scenario": {
+      "saved": "light",
+      "system": "dark",
+      "sample": 1
+    },
+    "data": {
+      "lcp": [
+        {
+          "time": 524,
+          "render": 524,
+          "load": 0,
+          "url": "",
+          "size": 3895,
+          "element": "-translate-y-px text-[2rem]/none font-medium tracking-tight"
+        },
+        {
+          "time": 1208,
+          "render": 1208,
+          "load": 1188.8999999761581,
+          "url": "http://localhost:3000/avatar.jpg",
+          "size": 25567,
+          "element": "size-full rounded-[inherit] object-cover block select-none"
+        },
+        {
+          "time": 2004,
+          "render": 2004,
+          "load": 1985.3999999761581,
+          "url": "http://localhost:3000/pixel-town/preview-day.webp",
+          "size": 176024,
+          "element": "hmxMRa_preview"
+        }
+      ],
+      "cls": [
+        {
+          "time": 1922.2000000476837,
+          "value": 0.0007261847190361047
+        }
+      ],
+      "themes": [
+        {
+          "theme": "light",
+          "time": 320.60000002384186
+        }
+      ],
+      "theme": "light",
+      "links": [
+        {
+          "href": "/avatar.jpg",
+          "priority": "auto"
+        }
+      ],
+      "preview": {
+        "image": "url(\"http://localhost:3000/pixel-town/preview-day.webp\")",
+        "bounds": {
+          "x": 252,
+          "y": 88,
+          "width": 766,
+          "height": 229.796875,
+          "top": 88,
+          "right": 1018,
+          "bottom": 317.796875,
+          "left": 252
+        },
+        "ready": "false"
+      },
+      "firstFrame": "{\"mounted\":1904.2999999523163,\"importStarted\":1904.2999999523163,\"importReady\":2767.399999976158,\"gameStarted\":2767.7999999523163,\"gameConstructed\":2782.399999976158,\"preloadStarted\":2836.5}",
+      "navigation": {
+        "responseStart": 81.70000004768372,
+        "responseEnd": 177
+      },
+      "resources": [
+        {
+          "url": "http://localhost:3000/pixel-town/preview-day.webp",
+          "start": 334.10000002384186,
+          "request": 596.5,
+          "response": 676.7000000476837,
+          "end": 1984.1000000238419,
+          "transfer": 281518,
+          "encoded": 281218
+        }
+      ]
+    },
+    "network": [
+      {
+        "id": "26228.62",
+        "url": "http://localhost:3000/pixel-town/preview-day.webp",
+        "initialPriority": "Low",
+        "initiator": "parser",
+        "initiatorUrl": "http://localhost:3000/_next/static/chunks/203rh8xvpae5y.css",
+        "status": 200,
+        "diskCache": false,
+        "serviceWorker": false,
+        "changes": [
+          {
+            "priority": "High",
+            "timestamp": 570765.648485
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "scenario": {
+      "saved": null,
+      "system": "light",
+      "sample": 1
+    },
+    "data": {
+      "lcp": [
+        {
+          "time": 536,
+          "render": 536,
+          "load": 0,
+          "url": "",
+          "size": 3895,
+          "element": "-translate-y-px text-[2rem]/none font-medium tracking-tight"
+        },
+        {
+          "time": 1284,
+          "render": 1284,
+          "load": 1268.3999999761581,
+          "url": "http://localhost:3000/avatar.jpg",
+          "size": 25567,
+          "element": "size-full rounded-[inherit] object-cover block select-none"
+        },
+        {
+          "time": 2084,
+          "render": 2084,
+          "load": 2058.8000000715256,
+          "url": "http://localhost:3000/pixel-town/preview-day.webp",
+          "size": 176024,
+          "element": "hmxMRa_preview"
+        }
+      ],
+      "cls": [
+        {
+          "time": 531.8000000715256,
+          "value": 0.00002295716049765433
+        },
+        {
+          "time": 2024.8999999761581,
+          "value": 0.0007261847190361047
+        }
+      ],
+      "themes": [
+        {
+          "theme": "light",
+          "time": 307.60000002384186
+        }
+      ],
+      "theme": "light",
+      "links": [
+        {
+          "href": "/avatar.jpg",
+          "priority": "auto"
+        }
+      ],
+      "preview": {
+        "image": "url(\"http://localhost:3000/pixel-town/preview-day.webp\")",
+        "bounds": {
+          "x": 252,
+          "y": 88,
+          "width": 766,
+          "height": 229.796875,
+          "top": 88,
+          "right": 1018,
+          "bottom": 317.796875,
+          "left": 252
+        },
+        "ready": "false"
+      },
+      "firstFrame": "{\"mounted\":2014,\"importStarted\":2014.1000000238419,\"importReady\":2841.8000000715256,\"gameStarted\":2842.2000000476837,\"gameConstructed\":2856.899999976158,\"preloadStarted\":2916.2000000476837}",
+      "navigation": {
+        "responseStart": 81.39999997615814,
+        "responseEnd": 162.30000007152557
+      },
+      "resources": [
+        {
+          "url": "http://localhost:3000/pixel-town/preview-day.webp",
+          "start": 323.3000000715256,
+          "request": 598.2000000476837,
+          "response": 678.3000000715256,
+          "end": 2057.899999976158,
+          "transfer": 281518,
+          "encoded": 281218
+        }
+      ]
+    },
+    "network": [
+      {
+        "id": "33916.62",
+        "url": "http://localhost:3000/pixel-town/preview-day.webp",
+        "initialPriority": "Low",
+        "initiator": "parser",
+        "initiatorUrl": "http://localhost:3000/_next/static/chunks/203rh8xvpae5y.css",
+        "status": 200,
+        "diskCache": false,
+        "serviceWorker": false,
+        "changes": [
+          {
+            "priority": "High",
+            "timestamp": 570771.891508
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "scenario": {
+      "saved": null,
+      "system": "dark",
+      "sample": 1
+    },
+    "data": {
+      "lcp": [
+        {
+          "time": 520,
+          "render": 520,
+          "load": 0,
+          "url": "",
+          "size": 3895,
+          "element": "-translate-y-px text-[2rem]/none font-medium tracking-tight"
+        },
+        {
+          "time": 1228,
+          "render": 1228,
+          "load": 1209.6000000238419,
+          "url": "http://localhost:3000/avatar.jpg",
+          "size": 25567,
+          "element": "size-full rounded-[inherit] object-cover block select-none"
+        },
+        {
+          "time": 2048,
+          "render": 2048,
+          "load": 2035.3000000715256,
+          "url": "http://localhost:3000/pixel-town/preview-night.webp",
+          "size": 176024,
+          "element": "hmxMRa_preview"
+        }
+      ],
+      "cls": [
+        {
+          "time": 1985,
+          "value": 0.0007261847190361047
+        }
+      ],
+      "themes": [
+        {
+          "theme": "dark",
+          "time": 309.5
+        }
+      ],
+      "theme": "dark",
+      "links": [
+        {
+          "href": "/avatar.jpg",
+          "priority": "auto"
+        }
+      ],
+      "preview": {
+        "image": "url(\"http://localhost:3000/pixel-town/preview-night.webp\")",
+        "bounds": {
+          "x": 252,
+          "y": 88,
+          "width": 766,
+          "height": 229.796875,
+          "top": 88,
+          "right": 1018,
+          "bottom": 317.796875,
+          "left": 252
+        },
+        "ready": "false"
+      },
+      "firstFrame": "{\"mounted\":1987.5,\"importStarted\":1987.6000000238419,\"importReady\":2817.600000023842,\"gameStarted\":2818.2000000476837,\"gameConstructed\":2840.3000000715256,\"preloadStarted\":2901.8000000715256}",
+      "navigation": {
+        "responseStart": 81.60000002384186,
+        "responseEnd": 178.60000002384186
+      },
+      "resources": [
+        {
+          "url": "http://localhost:3000/pixel-town/preview-night.webp",
+          "start": 325.40000009536743,
+          "request": 569,
+          "response": 649.2000000476837,
+          "end": 2034.2000000476837,
+          "transfer": 257168,
+          "encoded": 256868
+        }
+      ]
+    },
+    "network": [
+      {
+        "id": "55984.62",
+        "url": "http://localhost:3000/pixel-town/preview-night.webp",
+        "initialPriority": "Low",
+        "initiator": "parser",
+        "initiatorUrl": "http://localhost:3000/_next/static/chunks/203rh8xvpae5y.css",
+        "status": 200,
+        "diskCache": false,
+        "serviceWorker": false,
+        "changes": [
+          {
+            "priority": "High",
+            "timestamp": 570778.15539
+          }
+        ]
+      }
+    ],
+    "errors": []
+  }
+]

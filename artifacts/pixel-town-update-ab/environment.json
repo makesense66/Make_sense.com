@@ -1,0 +1,36 @@
+{
+  "browser": {
+    "Browser": "Chrome/157.0.8103.51",
+    "File-Path-Style": "windows",
+    "Protocol-Version": "1.3",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+    "V8-Version": "15.7.112.23",
+    "WebKit-Version": "537.36 (@653674df293788cf4932c40d914e9e15b41a2d31)",
+    "webSocketDebuggerUrl": "ws://127.0.0.1:9231/devtools/browser/dc2f22af-c53f-43db-aff0-bcd2b5576f52"
+  },
+  "viewport": [
+    1280,
+    900
+  ],
+  "dpr": 1,
+  "theme": "light",
+  "extensions": "disabled; isolated profile",
+  "cache": "enabled and warmed; all resources and fonts completed before sampling",
+  "network": "localhost; no throttling; no network expected during measurement",
+  "order": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "C",
+    "A",
+    "D",
+    "B",
+    "D",
+    "C",
+    "B",
+    "A"
+  ],
+  "durationMs": 10000,
+  "frameMetric": "Scene.update arrival timestamps; NOT GPU presentation FPS"
+}

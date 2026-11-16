@@ -1,0 +1,242 @@
+[
+  {
+    "mobile": false,
+    "theme": "day",
+    "before": {
+      "preview": {
+        "x": 252,
+        "y": 88,
+        "width": 766,
+        "height": 229.796875,
+        "top": 88,
+        "right": 1018,
+        "bottom": 317.796875,
+        "left": 252
+      },
+      "viewport": {
+        "x": 252,
+        "y": 88,
+        "width": 766,
+        "height": 229.796875,
+        "top": 88,
+        "right": 1018,
+        "bottom": 317.796875,
+        "left": 252
+      },
+      "background": "url(\"http://localhost:3103/pixel-town/preview-day.webp\")"
+    },
+    "after": {
+      "preview": {
+        "x": 252,
+        "y": 88,
+        "width": 766,
+        "height": 229.796875,
+        "top": 88,
+        "right": 1018,
+        "bottom": 317.796875,
+        "left": 252
+      },
+      "canvas": {
+        "x": 252,
+        "y": 88,
+        "width": 765.984375,
+        "height": 229.796875,
+        "top": 88,
+        "right": 1017.984375,
+        "bottom": 317.796875,
+        "left": 252
+      },
+      "canvasCount": 1,
+      "overflow": false
+    },
+    "asset": {
+      "status": 200,
+      "bytes": 281218,
+      "width": 1200,
+      "height": 360
+    },
+    "layoutDelta": 0,
+    "canvasAlignmentError": 0.015625,
+    "errors": []
+  },
+  {
+    "mobile": false,
+    "theme": "night",
+    "before": {
+      "preview": {
+        "x": 252,
+        "y": 88,
+        "width": 766,
+        "height": 229.796875,
+        "top": 88,
+        "right": 1018,
+        "bottom": 317.796875,
+        "left": 252
+      },
+      "viewport": {
+        "x": 252,
+        "y": 88,
+        "width": 766,
+        "height": 229.796875,
+        "top": 88,
+        "right": 1018,
+        "bottom": 317.796875,
+        "left": 252
+      },
+      "background": "url(\"http://localhost:3103/pixel-town/preview-night.webp\")"
+    },
+    "after": {
+      "preview": {
+        "x": 252,
+        "y": 88,
+        "width": 766,
+        "height": 229.796875,
+        "top": 88,
+        "right": 1018,
+        "bottom": 317.796875,
+        "left": 252
+      },
+      "canvas": {
+        "x": 252,
+        "y": 88,
+        "width": 765.984375,
+        "height": 229.796875,
+        "top": 88,
+        "right": 1017.984375,
+        "bottom": 317.796875,
+        "left": 252
+      },
+      "canvasCount": 1,
+      "overflow": false
+    },
+    "asset": {
+      "status": 200,
+      "bytes": 256868,
+      "width": 1200,
+      "height": 360
+    },
+    "layoutDelta": 0,
+    "canvasAlignmentError": 0.015625,
+    "errors": []
+  },
+  {
+    "mobile": true,
+    "theme": "day",
+    "before": {
+      "preview": {
+        "x": -165,
+        "y": 80,
+        "width": 720,
+        "height": 216,
+        "top": 80,
+        "right": 555,
+        "bottom": 296,
+        "left": -165
+      },
+      "viewport": {
+        "x": 9,
+        "y": 80,
+        "width": 372,
+        "height": 216,
+        "top": 80,
+        "right": 381,
+        "bottom": 296,
+        "left": 9
+      },
+      "background": "url(\"http://localhost:3103/pixel-town/preview-day.webp\")"
+    },
+    "after": {
+      "preview": {
+        "x": -165,
+        "y": 80,
+        "width": 720,
+        "height": 216,
+        "top": 80,
+        "right": 555,
+        "bottom": 296,
+        "left": -165
+      },
+      "canvas": {
+        "x": -165,
+        "y": 80,
+        "width": 720,
+        "height": 216,
+        "top": 80,
+        "right": 555,
+        "bottom": 296,
+        "left": -165
+      },
+      "canvasCount": 1,
+      "overflow": false
+    },
+    "asset": {
+      "status": 200,
+      "bytes": 281218,
+      "width": 1200,
+      "height": 360
+    },
+    "layoutDelta": 0,
+    "canvasAlignmentError": 0,
+    "errors": []
+  },
+  {
+    "mobile": true,
+    "theme": "night",
+    "before": {
+      "preview": {
+        "x": -165,
+        "y": 80,
+        "width": 720,
+        "height": 216,
+        "top": 80,
+        "right": 555,
+        "bottom": 296,
+        "left": -165
+      },
+      "viewport": {
+        "x": 9,
+        "y": 80,
+        "width": 372,
+        "height": 216,
+        "top": 80,
+        "right": 381,
+        "bottom": 296,
+        "left": 9
+      },
+      "background": "url(\"http://localhost:3103/pixel-town/preview-night.webp\")"
+    },
+    "after": {
+      "preview": {
+        "x": -165,
+        "y": 80,
+        "width": 720,
+        "height": 216,
+        "top": 80,
+        "right": 555,
+        "bottom": 296,
+        "left": -165
+      },
+      "canvas": {
+        "x": -165,
+        "y": 80,
+        "width": 720,
+        "height": 216,
+        "top": 80,
+        "right": 555,
+        "bottom": 296,
+        "left": -165
+      },
+      "canvasCount": 1,
+      "overflow": false
+    },
+    "asset": {
+      "status": 200,
+      "bytes": 256868,
+      "width": 1200,
+      "height": 360
+    },
+    "layoutDelta": 0,
+    "canvasAlignmentError": 0,
+    "errors": []
+  }
+]
