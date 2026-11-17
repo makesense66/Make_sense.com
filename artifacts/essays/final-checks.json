@@ -1,0 +1,103 @@
+{
+  "typeScript": "passed",
+  "relatedLint": "passed",
+  "productionBuild": "passed",
+  "emptyBuild": "passed",
+  "browserChecks": {
+    "checks": [
+      {
+        "name": "默认倒序和三篇卡片",
+        "passed": true
+      },
+      {
+        "name": "列表metadata保留",
+        "passed": true
+      },
+      {
+        "name": "每篇测试数据均标明",
+        "passed": true
+      },
+      {
+        "name": "有封面正常加载、无封面纯色占位",
+        "passed": true
+      },
+      {
+        "name": "桌面两列且无横向溢出",
+        "passed": true
+      },
+      {
+        "name": "正序最早在前",
+        "passed": true
+      },
+      {
+        "name": "详情字段和metadata test-a-small-observation",
+        "passed": true
+      },
+      {
+        "name": "详情字段和metadata test-first-note",
+        "passed": true
+      },
+      {
+        "name": "详情字段和metadata test-a-weekly-pause",
+        "passed": true
+      },
+      {
+        "name": "重复点击保持有效详情",
+        "passed": true
+      },
+      {
+        "name": "快速切换点击目标正常",
+        "passed": true
+      },
+      {
+        "name": "不存在文章进入局部404且无其他文章正文",
+        "passed": true
+      },
+      {
+        "name": "移动端单列无溢出 390",
+        "passed": true
+      },
+      {
+        "name": "移动端单列无溢出 320",
+        "passed": true
+      },
+      {
+        "name": "封面404后仍显示纯色及完整卡片",
+        "passed": true
+      },
+      {
+        "name": "封面失败不影响导航",
+        "passed": true
+      },
+      {
+        "name": "无运行时异常",
+        "passed": true
+      }
+    ],
+    "errors": []
+  },
+  "emptyChecks": {
+    "emptyBuild": "passed",
+    "emptyList": {
+      "cards": 0,
+      "emptyMessage": true,
+      "disabled": true
+    },
+    "detailMissingWithEmptyData": true,
+    "errors": []
+  },
+  "missingArticleResponses": [
+    {
+      "userAgent": "Mozilla/5.0",
+      "status": 404,
+      "noindex": true
+    },
+    {
+      "userAgent": "Googlebot",
+      "status": 404,
+      "noindex": true
+    }
+  ],
+  "unrelatedSourceChanges": [],
+  "testDataRestored": true
+}

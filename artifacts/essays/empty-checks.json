@@ -1,0 +1,10 @@
+{
+  "emptyBuild": "passed",
+  "emptyList": {
+    "cards": 0,
+    "emptyMessage": true,
+    "disabled": true
+  },
+  "detailMissingWithEmptyData": true,
+  "errors": []
+}

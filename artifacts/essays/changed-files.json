@@ -1,0 +1,10 @@
+[
+  "app/essays/page.tsx",
+  "features/essays/types/essay.ts",
+  "features/essays/data/essays.ts",
+  "features/essays/components/essay-cover.tsx",
+  "features/essays/components/essay-card.tsx",
+  "features/essays/components/essay-list.tsx",
+  "app/essays/[slug]/page.tsx",
+  "app/essays/[slug]/not-found.tsx"
+]
