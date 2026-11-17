@@ -1,0 +1,39 @@
+{
+  "databaseAvailable": false,
+  "realDatabaseAccess": false,
+  "checks": [
+    {
+      "command": "pnpm db:test:config",
+      "exitCode": 0,
+      "result": "3 passed"
+    },
+    {
+      "command": "pnpm db:check",
+      "exitCode": 0
+    },
+    {
+      "command": "pnpm exec tsc --noEmit",
+      "exitCode": 0
+    },
+    {
+      "command": "pnpm exec eslint lib/db scripts/migrate-db.mjs tests/db-config.test.mjs tests/db-schema.types.ts drizzle.config.ts",
+      "exitCode": 0
+    },
+    {
+      "command": "pnpm db:generate --name=verification",
+      "exitCode": 0,
+      "result": "No schema changes, nothing to migrate"
+    },
+    {
+      "command": "pnpm build (unchanged retry after Next.js security reminder)",
+      "exitCode": 0,
+      "result": "All 15 pages generated; existing security advisory remains"
+    }
+  ],
+  "notExecuted": [
+    "real PostgreSQL migration and repeat migration",
+    "database default values",
+    "database rejection of invalid enum values",
+    "status-filtered descending timestamp queries and index plan"
+  ]
+}

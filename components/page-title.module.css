@@ -1,0 +1,7 @@
+@import url("https://cn-font.claude-code-best.win/packages/lxgwwenkaibright/dist/LXGWBright-Medium/result.css");
+
+.title {
+  font-family: "LXGW Bright Medium", "PingFang SC", "Microsoft YaHei", serif;
+  /* This Medium font is published as weight 400 in the supplied stylesheet. */
+  font-weight: 400;
+}

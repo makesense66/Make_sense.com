@@ -1,9 +1,10 @@
 "use client"
 
-import { useState } from "react"
+import { type CSSProperties, useState } from "react"
 
 import type { Essay } from "../types/essay"
 import { EssayCard } from "./essay-card"
+import styles from "./macrame-wall.module.css"
 
 export function EssayList({ essays }: { essays: Essay[] }) {
   const [order, setOrder] = useState<"desc" | "asc">("desc")
@@ -14,7 +15,7 @@ export function EssayList({ essays }: { essays: Essay[] }) {
 
   return (
     <section aria-label="随笔列表">
-      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-line p-4">
+      <div className={styles.toolbar}>
         <p role="status" className="text-sm text-muted-foreground">共 {essays.length} 篇随笔</p>
         <label className="flex items-center gap-2 text-sm">
           发布时间
@@ -31,16 +32,25 @@ export function EssayList({ essays }: { essays: Essay[] }) {
         </label>
       </div>
       {essays.some((essay) => essay.isTestData) && (
-        <p className="border-b border-line p-4 text-xs leading-6 text-muted-foreground">
+        <p className={styles.testNote}>
           当前包含明确标注的功能测试随笔，用于验收页面，不代表作者真实经历。
         </p>
       )}
       {sortedEssays.length > 0 ? (
-        <ul className="grid gap-4 p-4 sm:grid-cols-2">
-          {sortedEssays.map((essay) => <li key={essay.slug} className="min-w-0"><EssayCard essay={essay} /></li>)}
-        </ul>
+        <div className={styles.board}>
+          <ul className={styles.wall} style={{ "--essay-count": sortedEssays.length } as CSSProperties}>
+            {sortedEssays.map((essay) => (
+              <li key={essay.slug} className={styles.hanging}>
+                <span aria-hidden="true" className={styles.head} />
+                <span aria-hidden="true" className={styles.bead} />
+                <EssayCard essay={essay} />
+                <span aria-hidden="true" className={styles.tail} />
+              </li>
+            ))}
+          </ul>
+        </div>
       ) : (
-        <p className="p-8 text-center text-sm text-muted-foreground">还没有发布随笔，之后再来看看吧。</p>
+        <p className={styles.empty}>还没有发布随笔，之后再来看看吧。</p>
       )}
     </section>
   )

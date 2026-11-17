@@ -1,0 +1,22 @@
+{
+  "modified": [
+    ".gitignore",
+    "package.json",
+    "package-lock.json",
+    "pnpm-lock.yaml"
+  ],
+  "added": [
+    ".env.example",
+    "drizzle.config.ts",
+    "lib/db/schema.ts",
+    "lib/db/env.mjs",
+    "lib/db/index.ts",
+    "lib/db/README.md",
+    "scripts/migrate-db.mjs",
+    "tests/db-config.test.mjs",
+    "tests/db-schema.types.ts",
+    "drizzle/0000_guestbook_messages.sql",
+    "drizzle/meta/0000_snapshot.json",
+    "drizzle/meta/_journal.json"
+  ]
+}

@@ -1,0 +1,207 @@
+/* Route-local sizing: the root shell and shared reading columns stay unchanged. */
+.page { width: 100%; min-width: 0; }
+.intro,
+.toolbar,
+.testNote {
+  width: 100%;
+  max-width: 1180px;
+  margin-inline: auto;
+  padding-inline: clamp(24px, 4vw, 56px);
+}
+.intro { padding-top: 28px; padding-bottom: 20px; }
+.intro nav { margin-bottom: 30px; }
+.intro h1 { margin-bottom: 10px; }
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-block: 16px;
+}
+.testNote {
+  padding-top: 0;
+  padding-bottom: 20px;
+  color: var(--muted-foreground);
+  font-size: 12px;
+  line-height: 1.8;
+}
+.board,
+.empty {
+  width: 100%;
+  /* 1254px source at half size keeps fibers fine, including on Retina displays. */
+  background-color: #ceccc9;
+  background-image: url("/images/essays/felt-texture.webp");
+  background-size: 627px 627px;
+  background-repeat: repeat;
+}
+/* Keep the real material's warm gray in both themes; paper owns its text colors. */
+.wall {
+  --columns: 1;
+  display: grid;
+  grid-template-columns: repeat(min(var(--columns), var(--essay-count)), minmax(0, 270px));
+  justify-content: center;
+  gap: 90px clamp(28px, 4vw, 64px);
+  width: 100%;
+  max-width: 1640px;
+  margin: 0 auto;
+  padding: 152px clamp(24px, 4vw, 64px) 198px;
+  list-style: none;
+}
+.hanging {
+  position: relative;
+  min-width: 0;
+  width: 100%;
+  max-width: 270px;
+  justify-self: center;
+  --tilt: -1.4deg;
+}
+.hanging:nth-child(4n + 2) { --tilt: 1.6deg; }
+.hanging:nth-child(4n + 3) { --tilt: -.7deg; }
+.hanging:nth-child(4n) { --tilt: 1deg; }
+/* Each grid cell continues its column's cord; DOM and visual order stay row-major. */
+.hanging::before {
+  content: "";
+  position: absolute;
+  width: 10px;
+  top: -90px;
+  bottom: 0;
+  left: calc(50% - 5px);
+  background: url("/images/essays/macrame/rope.png") center top / 10px auto repeat-y;
+  pointer-events: none;
+}
+.head,
+.bead,
+.tail {
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  transform: translateX(-50%);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  pointer-events: none;
+}
+.head {
+  display: none;
+  top: -146px;
+  width: 36px;
+  height: 158px;
+  background-image: url("/images/essays/macrame/knot-main.png");
+}
+.bead {
+  top: -48px;
+  width: 22px;
+  height: 22px;
+  background-image: url("/images/essays/macrame/bead.png");
+}
+.tail {
+  display: none;
+  top: calc(100% - 5px);
+  width: 33px;
+  height: 174px;
+  background-image: url("/images/essays/macrame/tassel.png");
+}
+.hanging:first-child .head { display: block; }
+.hanging:first-child .bead { display: none; }
+.hanging:first-child::before { top: -140px; }
+.hanging:last-child .tail { display: block; }
+.article { position: relative; height: 100%; }
+.photo {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  color: #35382f;
+  background: #f6f2eb;
+  /* The original paper supplies the textured border; content covers its blank center. */
+  border: 11px solid transparent;
+  border-bottom-width: 17px;
+  border-image: url("/images/essays/macrame/polaroid.png") 30 25 65 25 fill;
+  box-shadow: 1px 5px 8px rgb(35 30 20 / 16%);
+  transform: rotate(var(--tilt));
+  transform-origin: 50% 0;
+  transition: transform 280ms ease, box-shadow 280ms ease;
+  text-decoration: none;
+}
+.photo:focus-visible {
+  outline: 3px solid #806a46;
+  outline-offset: 5px;
+  transform: translateY(-4px) rotate(0deg);
+  box-shadow: 2px 10px 18px rgb(35 30 20 / 25%);
+}
+@media (hover: hover) {
+  .photo:hover {
+    transform: translateY(-4px) rotate(0deg);
+    box-shadow: 2px 10px 18px rgb(35 30 20 / 25%);
+  }
+}
+.picture { position: relative; }
+.cover {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: #c7c9c2;
+  box-shadow: inset 0 1px 3px rgb(30 30 20 / 12%);
+}
+/* The first loop occupies 268 of the asset's 730 rows. Display that loop
+   inside the photo viewport; leave the attached second loop/tassel outside. */
+.wrapping {
+  position: absolute;
+  inset: -8px -11px;
+  background: url("/images/essays/macrame/rope-diamond.png") center top / 100% 272.4% no-repeat;
+  pointer-events: none;
+}
+.caption {
+  position: relative;
+  flex: 1;
+  padding: 13px 5px 3px;
+  background: #f6f2eb;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.caption h2 { margin: 4px 0 7px; font-size: 14px; font-weight: 500; line-height: 1.6; }
+.caption time { display: block; color: #707268; font-size: 11px; letter-spacing: .06em; }
+.testLabel { color: #74776c; font-size: 10px; }
+.summary {
+  margin: 10px 0 0;
+  color: #626458;
+  font-size: 12px;
+  line-height: 1.8;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.empty { padding: 100px 24px; color: #50544f; text-align: center; font-size: 14px; }
+@media (min-width: 600px) {
+  .wall { --columns: 2; }
+  .hanging:nth-child(-n + 2) .head { display: block; }
+  .hanging:nth-child(-n + 2) .bead { display: none; }
+  .hanging:nth-child(-n + 2)::before { top: -140px; }
+  .hanging:nth-last-child(-n + 2) .tail { display: block; }
+}
+@media (min-width: 840px) {
+  .wall { --columns: 3; }
+  .hanging:nth-child(-n + 3) .head { display: block; }
+  .hanging:nth-child(-n + 3) .bead { display: none; }
+  .hanging:nth-child(-n + 3)::before { top: -140px; }
+  .hanging:nth-last-child(-n + 3) .tail { display: block; }
+}
+@media (min-width: 1120px) {
+  .wall { --columns: 4; }
+  .hanging:nth-child(-n + 4) .head { display: block; }
+  .hanging:nth-child(-n + 4) .bead { display: none; }
+  .hanging:nth-child(-n + 4)::before { top: -140px; }
+  .hanging:nth-last-child(-n + 4) .tail { display: block; }
+}
+@media (min-width: 1600px) {
+  .wall { --columns: 5; }
+  .hanging:nth-child(-n + 5) .head { display: block; }
+  .hanging:nth-child(-n + 5) .bead { display: none; }
+  .hanging:nth-child(-n + 5)::before { top: -140px; }
+  .hanging:nth-last-child(-n + 5) .tail { display: block; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .photo { transition: none; transform: none; }
+  .photo:hover, .photo:focus-visible { transform: none; }
+}

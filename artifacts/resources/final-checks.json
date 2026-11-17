@@ -1,0 +1,192 @@
+{
+  "typeScript": "passed",
+  "relatedESLint": "passed",
+  "productionBuild": {
+    "firstExit": 1,
+    "firstReason": "existing Next.js security reminder after page generation",
+    "retryExit": 0,
+    "dependenciesUpgraded": false,
+    "attemptExitCodes": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  "componentChecks": {
+    "checks": [
+      {
+        "name": "拒绝非法链接 javascript:alert(1)",
+        "passed": true
+      },
+      {
+        "name": "拒绝非法链接 data:text/html,x",
+        "passed": true
+      },
+      {
+        "name": "拒绝非法链接 mailto:a@example.com",
+        "passed": true
+      },
+      {
+        "name": "拒绝非法链接 ftp://example.com",
+        "passed": true
+      },
+      {
+        "name": "拒绝非法链接 //example.com",
+        "passed": true
+      },
+      {
+        "name": "拒绝非法链接 relative",
+        "passed": true
+      },
+      {
+        "name": "拒绝非法链接 ",
+        "passed": true
+      },
+      {
+        "name": "拒绝非法链接 https://",
+        "passed": true
+      },
+      {
+        "name": "接受HTTP(S) https://example.com",
+        "passed": true
+      },
+      {
+        "name": "接受HTTP(S) http://example.com/a",
+        "passed": true
+      },
+      {
+        "name": "接受HTTP(S)  HTTPS://example.com/path ",
+        "passed": true
+      },
+      {
+        "name": "空数组显示友好空状态",
+        "passed": true
+      },
+      {
+        "name": "非法资源卡片不生成链接且保留内容",
+        "passed": true
+      },
+      {
+        "name": "合法链接属性",
+        "passed": true
+      },
+      {
+        "name": "非法图标地址显示默认SVG",
+        "passed": true
+      }
+    ]
+  },
+  "browserChecks": {
+    "checks": [
+      {
+        "name": "标题简介及独立metadata正确",
+        "passed": true
+      },
+      {
+        "name": "3条示例资源、5个分类和推荐理由",
+        "passed": true
+      },
+      {
+        "name": "所有外链仅HTTP(S)、新标签页和安全rel",
+        "passed": true
+      },
+      {
+        "name": "缺少图标使用默认SVG",
+        "passed": true
+      },
+      {
+        "name": "桌面2列无溢出",
+        "passed": true
+      },
+      {
+        "name": "分类筛选 开发工具",
+        "passed": true
+      },
+      {
+        "name": "分类筛选 AI 工具",
+        "passed": true
+      },
+      {
+        "name": "分类筛选 学习资源",
+        "passed": true
+      },
+      {
+        "name": "分类筛选 设计灵感",
+        "passed": true
+      },
+      {
+        "name": "分类筛选 全部",
+        "passed": true
+      },
+      {
+        "name": "筛选不刷新页面",
+        "passed": true
+      },
+      {
+        "name": "Enter可操作分类",
+        "passed": true
+      },
+      {
+        "name": "Tab可聚焦资源卡片且焦点清晰",
+        "passed": true
+      },
+      {
+        "name": "键盘激活在新标签页打开正确URL",
+        "passed": true
+      },
+      {
+        "name": "新标签页opener为空",
+        "passed": true
+      },
+      {
+        "name": "深色主题保持卡片和筛选",
+        "passed": true
+      },
+      {
+        "name": "移动端单列、无横向溢出 390",
+        "passed": true
+      },
+      {
+        "name": "移动端单列、无横向溢出 320",
+        "passed": true
+      },
+      {
+        "name": "图标404回退默认SVG且卡片链接保留",
+        "passed": true
+      },
+      {
+        "name": "无未处理运行异常",
+        "passed": true
+      }
+    ],
+    "errors": []
+  },
+  "themeColors": {
+    "body": "lab(2.51107 0.242703 -0.886115)",
+    "card": "lab(2.51107 0.242703 -0.886115)",
+    "text": "lab(98.26 0 0)"
+  },
+  "changedSourceFiles": [
+    "app/resources/page.tsx",
+    "features/resources/types/resource.ts",
+    "features/resources/data/resources.ts",
+    "features/resources/lib/resource-url.ts",
+    "features/resources/components/resource-icon.tsx",
+    "features/resources/components/resource-card.tsx",
+    "features/resources/components/resource-list.tsx"
+  ],
+  "unrelatedChanges": [],
+  "priorUncommittedEssayFilesPreserved": true,
+  "newRuntimeDependencies": [],
+  "finalSourceHashes": {
+    "app/resources/page.tsx": "356a1bbd53be56b645418a8e2472e6149190406290084dc34878ad31de788363",
+    "features/resources/types/resource.ts": "5fbb3297a7c8709716c5b7a48fee3d1ced5d34aa36701e3ada85ec7f5b325e04",
+    "features/resources/data/resources.ts": "80bd6af793974566251ba51b1546073746c1ce3f147c979cdbb5d0f0ba7ca18a",
+    "features/resources/lib/resource-url.ts": "5d0f580290ac7bd9a13e8496a46d0532c642667970ab5e25a3a0fc6d898ecbbc",
+    "features/resources/components/resource-icon.tsx": "8915e8663d509ff060e1fbf4758814f452cb2516eecab57e4d8419b3898a6068",
+    "features/resources/components/resource-card.tsx": "ab31e6daa149d1bbc7c73adc1228c699d36852c68e15e8a21296def67b2aeaf0",
+    "features/resources/components/resource-list.tsx": "59a12ac43716f89a2865dc3a6567c73e598a3e1d102ae7dba5f270f7c51e7322"
+  },
+  "pendingHumanReview": true
+}

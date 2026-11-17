@@ -1,0 +1,9 @@
+[
+  "app/resources/page.tsx",
+  "features/resources/types/resource.ts",
+  "features/resources/data/resources.ts",
+  "features/resources/lib/resource-url.ts",
+  "features/resources/components/resource-icon.tsx",
+  "features/resources/components/resource-card.tsx",
+  "features/resources/components/resource-list.tsx"
+]

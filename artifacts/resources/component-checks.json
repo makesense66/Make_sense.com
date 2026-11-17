@@ -1,0 +1,64 @@
+{
+  "checks": [
+    {
+      "name": "拒绝非法链接 javascript:alert(1)",
+      "passed": true
+    },
+    {
+      "name": "拒绝非法链接 data:text/html,x",
+      "passed": true
+    },
+    {
+      "name": "拒绝非法链接 mailto:a@example.com",
+      "passed": true
+    },
+    {
+      "name": "拒绝非法链接 ftp://example.com",
+      "passed": true
+    },
+    {
+      "name": "拒绝非法链接 //example.com",
+      "passed": true
+    },
+    {
+      "name": "拒绝非法链接 relative",
+      "passed": true
+    },
+    {
+      "name": "拒绝非法链接 ",
+      "passed": true
+    },
+    {
+      "name": "拒绝非法链接 https://",
+      "passed": true
+    },
+    {
+      "name": "接受HTTP(S) https://example.com",
+      "passed": true
+    },
+    {
+      "name": "接受HTTP(S) http://example.com/a",
+      "passed": true
+    },
+    {
+      "name": "接受HTTP(S)  HTTPS://example.com/path ",
+      "passed": true
+    },
+    {
+      "name": "空数组显示友好空状态",
+      "passed": true
+    },
+    {
+      "name": "非法资源卡片不生成链接且保留内容",
+      "passed": true
+    },
+    {
+      "name": "合法链接属性",
+      "passed": true
+    },
+    {
+      "name": "非法图标地址显示默认SVG",
+      "passed": true
+    }
+  ]
+}

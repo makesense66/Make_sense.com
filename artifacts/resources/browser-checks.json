@@ -1,0 +1,85 @@
+{
+  "checks": [
+    {
+      "name": "标题简介及独立metadata正确",
+      "passed": true
+    },
+    {
+      "name": "3条示例资源、5个分类和推荐理由",
+      "passed": true
+    },
+    {
+      "name": "所有外链仅HTTP(S)、新标签页和安全rel",
+      "passed": true
+    },
+    {
+      "name": "缺少图标使用默认SVG",
+      "passed": true
+    },
+    {
+      "name": "桌面2列无溢出",
+      "passed": true
+    },
+    {
+      "name": "分类筛选 开发工具",
+      "passed": true
+    },
+    {
+      "name": "分类筛选 AI 工具",
+      "passed": true
+    },
+    {
+      "name": "分类筛选 学习资源",
+      "passed": true
+    },
+    {
+      "name": "分类筛选 设计灵感",
+      "passed": true
+    },
+    {
+      "name": "分类筛选 全部",
+      "passed": true
+    },
+    {
+      "name": "筛选不刷新页面",
+      "passed": true
+    },
+    {
+      "name": "Enter可操作分类",
+      "passed": true
+    },
+    {
+      "name": "Tab可聚焦资源卡片且焦点清晰",
+      "passed": true
+    },
+    {
+      "name": "键盘激活在新标签页打开正确URL",
+      "passed": true
+    },
+    {
+      "name": "新标签页opener为空",
+      "passed": true
+    },
+    {
+      "name": "深色主题保持卡片和筛选",
+      "passed": true
+    },
+    {
+      "name": "移动端单列、无横向溢出 390",
+      "passed": true
+    },
+    {
+      "name": "移动端单列、无横向溢出 320",
+      "passed": true
+    },
+    {
+      "name": "图标404回退默认SVG且卡片链接保留",
+      "passed": true
+    },
+    {
+      "name": "无未处理运行异常",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

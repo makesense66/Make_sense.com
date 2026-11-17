@@ -1,0 +1,254 @@
+diff --git a/app/resources/page.tsx b/app/resources/page.tsx
+index 6b00951..81e93d1 100644
+--- a/app/resources/page.tsx
++++ b/app/resources/page.tsx
+@@ -1,16 +1,18 @@
+ import type { Metadata } from "next"
+ 
+ import { SectionPage } from "@/components/section-page"
++import { ResourceList } from "@/features/resources/components/resource-list"
++import { RESOURCES } from "@/features/resources/data/resources"
+ 
+ export const metadata: Metadata = {
+-  title: "工具/资源推荐",
+-  description: "分享使用过的工具、学习资料和实用网站。",
++  title: "资源推荐",
++  description: "精选开发工具、AI 工具、学习资源与设计灵感。",
+ }
+ 
+ export default function ResourcesPage() {
+   return (
+-    <SectionPage title="工具/资源推荐" description="分享使用过的工具、学习资料和实用网站。">
+-      <p className="p-8 text-center text-sm text-muted-foreground">推荐内容整理中。</p>
++    <SectionPage title="资源推荐" description="精选开发工具、AI 工具、学习资源与设计灵感。">
++      <ResourceList resources={RESOURCES} />
+     </SectionPage>
+   )
+ }
+
+diff --git a/features/resources/types/resource.ts b/features/resources/types/resource.ts
+new file mode 100644
+index 0000000..18b608d
+--- /dev/null
++++ b/features/resources/types/resource.ts
+@@ -0,0 +1,14 @@
++export type ResourceCategory = "开发工具" | "AI 工具" | "学习资源" | "设计灵感"
++
++export const RESOURCE_CATEGORIES: ResourceCategory[] = ["开发工具", "AI 工具", "学习资源", "设计灵感"]
++
++export type Resource = {
++  id: string
++  name: string
++  description: string
++  recommendation?: string
++  url: string
++  category: ResourceCategory
++  icon?: string
++  isExample?: boolean
++}
+
+diff --git a/features/resources/data/resources.ts b/features/resources/data/resources.ts
+new file mode 100644
+index 0000000..d3313f3
+--- /dev/null
++++ b/features/resources/data/resources.ts
+@@ -0,0 +1,31 @@
++import type { Resource } from "../types/resource"
++
++// 页面功能示例，不代表站长使用经历或真实推荐；正式内容由站长后续替换。
++export const RESOURCES: Resource[] = [
++  {
++    id: "example-vscode",
++    name: "Visual Studio Code",
++    description: "代码编辑器的官方介绍与下载入口。",
++    url: "https://code.visualstudio.com/",
++    category: "开发工具",
++    icon: "https://code.visualstudio.com/favicon.ico",
++    isExample: true,
++  },
++  {
++    id: "example-chatgpt",
++    name: "ChatGPT",
++    description: "OpenAI 的对话式 AI 工具入口。",
++    url: "https://chatgpt.com/",
++    category: "AI 工具",
++    isExample: true,
++  },
++  {
++    id: "example-mdn",
++    name: "MDN Web Docs",
++    description: "Web 技术文档、参考资料与示例入口。",
++    recommendation: "此处演示后续填写的推荐理由；这是示例占位，不是站长的真实评价。",
++    url: "https://developer.mozilla.org/zh-CN/",
++    category: "学习资源",
++    isExample: true,
++  },
++]
+
+diff --git a/features/resources/lib/resource-url.ts b/features/resources/lib/resource-url.ts
+new file mode 100644
+index 0000000..59ffebb
+--- /dev/null
++++ b/features/resources/lib/resource-url.ts
+@@ -0,0 +1,8 @@
++export function getResourceHref(value: string): string | undefined {
++  try {
++    const url = new URL(value)
++    return url.protocol === "https:" || url.protocol === "http:" ? url.href : undefined
++  } catch {
++    return undefined
++  }
++}
+
+diff --git a/features/resources/components/resource-icon.tsx b/features/resources/components/resource-icon.tsx
+new file mode 100644
+index 0000000..df0b46d
+--- /dev/null
++++ b/features/resources/components/resource-icon.tsx
+@@ -0,0 +1,32 @@
++"use client"
++
++import Image from "next/image"
++import { GlobeIcon } from "lucide-react"
++import { useState } from "react"
++
++import { getResourceHref } from "../lib/resource-url"
++
++export function ResourceIcon({ icon }: { icon?: string }) {
++  const [failed, setFailed] = useState(false)
++  const [loaded, setLoaded] = useState(false)
++  const local = icon?.startsWith("/") && !icon.startsWith("//") && !icon.includes("\\")
++  const src = local ? icon : icon ? getResourceHref(icon) : undefined
++
++  return (
++    <span className="relative flex size-12 shrink-0 items-center justify-center rounded-lg border border-line bg-muted text-muted-foreground" aria-hidden="true">
++      {(!src || failed || !loaded) && <GlobeIcon className="size-6" />}
++      {src && !failed && (
++        <Image
++          src={src}
++          width={28}
++          height={28}
++          alt=""
++          unoptimized
++          className={"absolute size-7 object-contain " + (loaded ? "opacity-100" : "opacity-0")}
++          onLoad={() => setLoaded(true)}
++          onError={() => setFailed(true)}
++        />
++      )}
++    </span>
++  )
++}
+
+diff --git a/features/resources/components/resource-card.tsx b/features/resources/components/resource-card.tsx
+new file mode 100644
+index 0000000..c95e724
+--- /dev/null
++++ b/features/resources/components/resource-card.tsx
+@@ -0,0 +1,51 @@
++import { ArrowUpRightIcon } from "lucide-react"
++
++import { getResourceHref } from "../lib/resource-url"
++import type { Resource } from "../types/resource"
++import { ResourceIcon } from "./resource-icon"
++
++export function ResourceCard({ resource }: { resource: Resource }) {
++  const href = getResourceHref(resource.url)
++  const content = (
++    <>
++      <div className="flex items-start gap-3">
++        <ResourceIcon key={resource.icon ?? "default"} icon={resource.icon} />
++        <div className="min-w-0 flex-1 space-y-1">
++          {resource.isExample && <p className="text-xs text-muted-foreground">示例资源</p>}
++          <h2 className="text-lg leading-snug font-medium break-words">{resource.name}</h2>
++          <span className="inline-block rounded border border-line px-2 py-0.5 text-xs text-muted-foreground">{resource.category}</span>
++        </div>
++        {href && <ArrowUpRightIcon className="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />}
++      </div>
++      <p className="text-sm leading-6 break-words text-muted-foreground">{resource.description}</p>
++      {resource.recommendation && (
++        <div className="space-y-1 border-t border-line pt-3">
++          <p className="text-xs font-medium">推荐理由</p>
++          <p className="text-sm leading-6 break-words text-muted-foreground">{resource.recommendation}</p>
++        </div>
++      )}
++    </>
++  )
++  const className = "flex h-full min-w-0 flex-col gap-3 rounded-xl border border-line bg-background p-4"
++
++  return (
++    <article className="h-full min-w-0">
++      {href ? (
++        <a
++          href={href}
++          target="_blank"
++          rel="noopener noreferrer"
++          aria-label={resource.name + "（新标签页打开）"}
++          className={className + " transition-colors hover:bg-accent-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-foreground/50"}
++        >
++          {content}
++        </a>
++      ) : (
++        <div className={className}>
++          {content}
++          <p className="text-xs text-muted-foreground">链接暂不可用</p>
++        </div>
++      )}
++    </article>
++  )
++}
+
+diff --git a/features/resources/components/resource-list.tsx b/features/resources/components/resource-list.tsx
+new file mode 100644
+index 0000000..1764e88
+--- /dev/null
++++ b/features/resources/components/resource-list.tsx
+@@ -0,0 +1,49 @@
++"use client"
++
++import { useState } from "react"
++
++import { RESOURCE_CATEGORIES, type Resource, type ResourceCategory } from "../types/resource"
++import { ResourceCard } from "./resource-card"
++
++export function ResourceList({ resources }: { resources: Resource[] }) {
++  const [category, setCategory] = useState<ResourceCategory | "全部">("全部")
++  const filtered = category === "全部" ? resources : resources.filter((resource) => resource.category === category)
++
++  return (
++    <section aria-label="精选资源">
++      {resources.some((resource) => resource.isExample) && (
++        <p className="border-b border-line p-4 text-xs leading-6 text-muted-foreground">
++          当前为功能示例资源，不代表站长的使用经历或真实推荐评价；正式内容后续替换。
++        </p>
++      )}
++      <div className="space-y-3 border-b border-line p-4">
++        <div className="flex flex-wrap gap-2" role="group" aria-label="资源分类">
++          {(["全部", ...RESOURCE_CATEGORIES] as const).map((item) => (
++            <button
++              key={item}
++              type="button"
++              aria-pressed={category === item}
++              aria-controls="resource-results"
++              onClick={() => setCategory(item)}
++              className={"cursor-pointer rounded-md border border-line px-3 py-1.5 text-sm transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-foreground/50 " + (category === item ? "bg-foreground text-background" : "bg-background text-muted-foreground hover:bg-accent-muted")}
++            >
++              {item}
++            </button>
++          ))}
++        </div>
++        <p role="status" className="text-xs text-muted-foreground">共 {filtered.length} 个资源</p>
++      </div>
++      <div id="resource-results">
++        {filtered.length > 0 ? (
++          <ul className="grid gap-4 p-4 sm:grid-cols-2">
++            {filtered.map((resource) => <li key={resource.id} className="min-w-0"><ResourceCard resource={resource} /></li>)}
++          </ul>
++        ) : (
++          <p className="p-8 text-center text-sm text-muted-foreground">
++            {resources.length === 0 ? "还没有添加资源，之后再来看看吧。" : "这个分类还没有资源，试试其他分类吧。"}
++          </p>
++        )}
++      </div>
++    </section>
++  )
++}

@@ -1,0 +1,36 @@
+{
+  "changedExistingFiles": [
+    {
+      "file": ".gitignore",
+      "status": "changed"
+    },
+    {
+      "file": "app/blog/page.tsx",
+      "status": "changed"
+    },
+    {
+      "file": "app/essays/page.tsx",
+      "status": "changed"
+    },
+    {
+      "file": "app/resources/page.tsx",
+      "status": "changed"
+    },
+    {
+      "file": "components/section-page.tsx",
+      "status": "changed"
+    },
+    {
+      "file": "package-lock.json",
+      "status": "changed"
+    },
+    {
+      "file": "package.json",
+      "status": "changed"
+    },
+    {
+      "file": "pnpm-lock.yaml",
+      "status": "changed"
+    }
+  ]
+}

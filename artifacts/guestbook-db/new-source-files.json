@@ -1,0 +1,11 @@
+[
+  "lib/db/schema.ts",
+  "lib/db/env.mjs",
+  "lib/db/index.ts",
+  "drizzle.config.ts",
+  "scripts/migrate-db.mjs",
+  ".env.example",
+  "lib/db/README.md",
+  "tests/db-config.test.mjs",
+  "tests/db-schema.types.ts"
+]

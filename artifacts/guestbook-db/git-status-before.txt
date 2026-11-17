@@ -1,0 +1,32 @@
+ M app/essays/page.tsx
+ M app/resources/page.tsx
+ M features/essays/components/essay-card.tsx
+ M features/essays/components/essay-cover.tsx
+ M features/essays/components/essay-list.tsx
+?? artifacts/guestbook-db/before-gitignore.txt
+?? artifacts/guestbook-db/before-hashes.json
+?? artifacts/guestbook-db/before-package-lock.json
+?? artifacts/guestbook-db/before-package.json
+?? artifacts/guestbook-db/before-pnpm-lock.yaml
+?? artifacts/resources/before-hashes.json
+?? artifacts/resources/before-page.txt
+?? artifacts/resources/browser-checks.json
+?? artifacts/resources/changed-files.json
+?? artifacts/resources/changes.diff
+?? artifacts/resources/component-checks.json
+?? artifacts/resources/desktop-dark.png
+?? artifacts/resources/desktop-light.png
+?? artifacts/resources/final-checks.json
+?? artifacts/resources/icon-fallback.png
+?? artifacts/resources/mobile-light.png
+?? artifacts/resources/review.md
+?? artifacts/resources/theme-colors.json
+?? features/essays/components/macrame-wall.module.css
+?? features/resources/components/resource-card.tsx
+?? features/resources/components/resource-icon.tsx
+?? features/resources/components/resource-list.tsx
+?? features/resources/data/resources.ts
+?? features/resources/lib/resource-url.ts
+?? features/resources/types/resource.ts
+?? public/images/essays/bg.png
+?? public/images/essays/felt-texture.webp

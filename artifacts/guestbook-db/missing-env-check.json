@@ -1,0 +1,7 @@
+{
+  "exitCode": 1,
+  "stdout": "",
+  "stderr": "DATABASE_URL is required. Configure it on the server or in .env.local.\n",
+  "isolatedCwd": true,
+  "realDatabaseAccess": false
+}
