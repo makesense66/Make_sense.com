@@ -1,9 +1,11 @@
+@import url("https://cn-font.claude-code-best.win/packages/lxgwwenkaibright/dist/LXGWBright-Medium/result.css");
 @import "tailwindcss";
 @import "shadcn/tailwind.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
+  --font-cjk: "LXGW Bright Medium";
   --muted-foreground: oklch(0.552 0.016 285.938);
   --background: #ffffff;
   --foreground: oklch(0.141 0.005 285.823);
@@ -49,11 +51,11 @@
   --color-muted-foreground: var(--muted-foreground);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans), "PingFang SC", "Microsoft YaHei", sans-serif;
-  --font-heading: var(--font-geist-sans), "PingFang SC", "Microsoft YaHei", sans-serif;
-  --font-mono: var(--font-geist-mono), "PingFang SC", "Microsoft YaHei", monospace;
+  --font-sans: var(--font-geist-sans), var(--font-cjk), "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-heading: var(--font-geist-sans), var(--font-cjk), "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-mono: var(--font-geist-mono), var(--font-cjk), "PingFang SC", "Microsoft YaHei", monospace;
   --default-mono-font-feature-settings: "ss11" 1, "zero" 1, "tnum" 1;
-  --font-handwritten:var(--font-caveat);
+  --font-handwritten: var(--font-caveat), var(--font-cjk), "PingFang SC", "Microsoft YaHei", cursive;
   --color-line: var(--line);
 }
 
@@ -77,7 +79,7 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-geist-sans), "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-family: var(--font-geist-sans), var(--font-cjk), "PingFang SC", "Microsoft YaHei", sans-serif;
   font-synthesis-weight: none;
   text-rendering: optimizeLegibility;
 }

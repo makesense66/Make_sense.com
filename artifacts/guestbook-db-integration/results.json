@@ -1,0 +1,74 @@
+{
+  "runId": "3d22a739-0c2a-496e-b815-84c349d7e427",
+  "postgresVersion": "postgres (PostgreSQL) 18.6",
+  "independentTemporaryCluster": true,
+  "host": "127.0.0.1",
+  "database": "guestbook_task01_3d22a7390c2a496eb81584c349d7e427",
+  "checks": [
+    {
+      "name": "isolated target identity",
+      "passed": true,
+      "host": "127.0.0.1",
+      "port": 9891,
+      "database": "guestbook_task01_3d22a7390c2a496eb81584c349d7e427",
+      "ownsNewCluster": true
+    },
+    {
+      "name": "existing migration first execution",
+      "passed": true,
+      "exitCode": 0
+    },
+    {
+      "name": "database defaults",
+      "passed": true,
+      "uuidGenerated": true,
+      "nickname": "匿名访客",
+      "status": "pending",
+      "createdAtGenerated": true,
+      "reviewedAt": null
+    },
+    {
+      "name": "database rejects illegal status",
+      "passed": true,
+      "sqlstate": "22P02",
+      "invalidRowInserted": false
+    },
+    {
+      "name": "status filter and descending creation time",
+      "passed": true,
+      "counts": {
+        "pending": 2,
+        "approved": 3,
+        "rejected": 1
+      },
+      "approvedOrder": [
+        "approved newest",
+        "approved middle",
+        "approved oldest"
+      ]
+    },
+    {
+      "name": "guestbook_messages_status_created_at_idx",
+      "passed": true,
+      "valid": true,
+      "ready": true,
+      "definition": "CREATE INDEX guestbook_messages_status_created_at_idx ON public.guestbook_messages USING btree (status, created_at DESC NULLS LAST)"
+    },
+    {
+      "name": "repeated migration preserves schema, rows and migration history",
+      "passed": true,
+      "exitCode": 0,
+      "preservedRows": 6,
+      "migrationRecords": 1,
+      "schemaUnchanged": true
+    }
+  ],
+  "cleanup": {
+    "remainingMessages": 0,
+    "testRowsRemoved": true,
+    "serverStopped": true,
+    "temporaryClusterRemoved": true
+  },
+  "port": 9891,
+  "passed": true
+}

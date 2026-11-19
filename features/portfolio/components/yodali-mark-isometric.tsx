@@ -90,7 +90,7 @@ export function YodaliMarkIsometric() {
             y="177"
             textAnchor="middle"
             dominantBaseline="central"
-            fontFamily="'Microsoft YaHei', 'PingFang SC', sans-serif"
+            fontFamily="var(--font-cjk), 'Microsoft YaHei', 'PingFang SC', sans-serif"
             fontSize="144"
             fontWeight="900"
             letterSpacing="-4"

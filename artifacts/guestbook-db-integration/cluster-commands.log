@@ -1,0 +1,36 @@
+postgres exit=0
+postgres (PostgreSQL) 18.6
+
+initdb exit=0
+The files belonging to this database system will be owned by user "ASUS".
+This user must also own the server process.
+
+The database cluster will be initialized with locale "C".
+The default text search configuration will be set to "english".
+
+Data page checksums are enabled.
+
+creating directory C:/Users/ASUS/AppData/Local/Temp/guestbook-task01-3d22a739-0c2a-496e-b815-84c349d7e427/data ... ok
+creating subdirectories ... ok
+selecting dynamic shared memory implementation ... windows
+selecting default "max_connections" ... 100
+selecting default "shared_buffers" ... 128MB
+selecting default time zone ... Asia/Shanghai
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... ok
+syncing data to disk ... ok
+
+Success. You can now start the database server using:
+
+    ^"D^:^\PostgreSQL^\bin^\pg^_ctl^" -D ^"C^:^\Users^\ASUS^\AppData^\Local^\Temp^\guestbook^-task01^-3d22a739^-0c2a^-496e^-b815^-84c349d7e427^\data^" -l logfile start
+
+
+pg_ctl exit=0
+waiting for server to start.... done
+server started
+
+pg_ctl exit=0
+waiting for server to shut down.... done
+server stopped
+

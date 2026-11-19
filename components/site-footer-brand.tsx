@@ -45,7 +45,7 @@ export function SiteFooterBrand() {
               x="500"
               y="250"
               textAnchor="middle"
-              fontFamily="'Microsoft YaHei', 'PingFang SC', sans-serif"
+              fontFamily="var(--font-cjk), 'Microsoft YaHei', 'PingFang SC', sans-serif"
               fontSize="280"
               fontWeight="900"
               textLength="940"

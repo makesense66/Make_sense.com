@@ -1,0 +1,6 @@
+node scripts/migrate-db.mjs exit=0
+Database migrations completed.
+
+node scripts/migrate-db.mjs exit=0
+Database migrations completed.
+
