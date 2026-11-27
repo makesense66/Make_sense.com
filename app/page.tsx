@@ -1,3 +1,5 @@
+import { pageMetadata, SITE_TITLE, SITE_DESCRIPTION } from "@/lib/metadata"
+
 
 import {USER} from "@/features/portfolio/data/user"
 import { FlipSentences } from "@/features/portfolio/components/flip-sentences"
@@ -13,6 +15,11 @@ import { TechStack } from "@/features/portfolio/components/tech-stack"
 import { Blog } from "@/features/portfolio/components/blog"
 import { ActivityCalendar } from "@/features/portfolio/components/activity-calendar"
 import { ACTIVITY_RECORDS, ACTIVITY_YEAR } from "@/features/portfolio/data/activity-calendar"
+export const metadata = {
+  ...pageMetadata(SITE_TITLE, SITE_DESCRIPTION, "/"),
+  title: { absolute: SITE_TITLE },
+}
+
 export default function Home() {
   return (
     <main className="w-full overflow-x-clip px-2">

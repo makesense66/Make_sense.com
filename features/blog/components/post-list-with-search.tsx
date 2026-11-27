@@ -13,7 +13,7 @@ export function PostListWithSearch({ posts }: { posts: Post[] }) {
 
   return (
     <section aria-label="文章搜索">
-      <div className="space-y-3 border-b border-line p-4">
+      <div className="screen-line-bottom isolate space-y-3 p-4 after:z-1">
         <PostSearchInput query={query} onQueryChange={setQuery} />
         <p role="status" className="text-xs text-muted-foreground">
           共找到 {filteredPosts.length} 篇文章

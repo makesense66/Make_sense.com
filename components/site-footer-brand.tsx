@@ -1,45 +1,29 @@
 "use client"
 
-import { useId, type PointerEvent } from "react"
-import { motion, useReducedMotion, useSpring } from "motion/react"
+import { useId } from "react"
 
 import styles from "./site-footer.module.css"
 
 export function SiteFooterBrand() {
   const gradientId = useId()
-  const shouldReduceMotion = useReducedMotion()
-  const gradientX = useSpring(500, { stiffness: 150, damping: 25 })
-
-  function handlePointerMove(event: PointerEvent<HTMLDivElement>) {
-    if (shouldReduceMotion || event.pointerType === "touch") return
-    const bounds = event.currentTarget.getBoundingClientRect()
-    if (!bounds.width) return
-    // 与原站一致，只沿水平方向移动线性渐变的起点。
-    gradientX.set(Math.max(0, Math.min(1, (event.clientX - bounds.left) / bounds.width)) * 1000)
-  }
-
-  function handlePointerLeave() {
-    if (shouldReduceMotion) return
-    gradientX.set(500)
-  }
 
   return (
     <div className={styles.brand} aria-hidden="true">
-      <div className={styles.brandViewport} onPointerMove={handlePointerMove} onPointerLeave={handlePointerLeave}>
+      <div className={styles.brandViewport}>
         <div className={styles.brandPosition}>
           <svg viewBox="0 0 1000 320" className={styles.brandSvg} xmlns="http://www.w3.org/2000/svg">
             <defs>
-              <motion.linearGradient
+              <linearGradient
                 id={gradientId}
                 gradientUnits="userSpaceOnUse"
-                x1={shouldReduceMotion ? 500 : gradientX}
+                x1="500"
                 y1="1"
                 x2="500"
                 y2="320"
               >
                 <stop offset="0.625" stopColor="var(--foreground)" stopOpacity="0" />
                 <stop offset="1" stopColor="var(--foreground)" />
-              </motion.linearGradient>
+              </linearGradient>
             </defs>
             <text
               x="500"

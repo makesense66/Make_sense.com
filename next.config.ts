@@ -7,7 +7,9 @@ const nextConfig: NextConfig = {
   },
   cacheComponents: true,
   partialPrefetching: true,
-  productionBrowserSourceMaps: true,
+  outputFileTracingIncludes: {
+    "/*": ["./content/**/*.md", "./public/pixel-town/scene.json"],
+  },
   turbopack: {
     rules: {
       "*.css": {

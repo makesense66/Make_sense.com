@@ -21,19 +21,19 @@ export function SiteFooter() {
         </div>
         <dl className="grid grid-cols-2 gap-px bg-line font-mono md:grid-cols-4">
           <div className={styles.field}>
-            <dt>作者 / Author</dt>
+            <dt>作者</dt>
             <dd>{USER.displayName}</dd>
           </div>
           <div className={styles.field}>
-            <dt>方向 / Focus</dt>
+            <dt>方向</dt>
             <dd>{USER.direction}</dd>
           </div>
           <div className={styles.field + " col-span-2"}>
-            <dt>构建 / Built with</dt>
+            <dt>构建</dt>
             <dd>Next.js · React · TypeScript · Tailwind CSS</dd>
           </div>
           <div className={styles.field + " col-span-2"}>
-            <dt>探索 / Explore</dt>
+            <dt>探索</dt>
             <dd>
               <nav aria-label="页脚导航" className="grid grid-cols-2 gap-x-4 gap-y-0.5">
                 {NAV_ITEMS.map((item) => (
@@ -43,7 +43,7 @@ export function SiteFooter() {
             </dd>
           </div>
           <div className={styles.field + " col-span-2"}>
-            <dt>联系 / Contact</dt>
+            <dt>联系</dt>
             <dd>
               <a href={"mailto:" + USER.email} className={styles.link + " break-all"}>{USER.email}</a>
             </dd>

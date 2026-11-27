@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
-import { Caveat,Geist, Geist_Mono } from "next/font/google";
+import { getSiteUrl } from "@/lib/site-url.mjs";
+import { SITE_TITLE, SITE_DESCRIPTION } from "@/lib/metadata";
+import { Geist, Geist_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { ThemeProvider } from "@/components/theme-provider";
@@ -15,19 +18,23 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const caveat = Caveat({
-  subsets:["latin"],
-  weight:["400","500"],
-  display:"swap",
-  variable:"--font-caveat",
+// Keep Caveat local: Google can return font URLs that this Turbopack version cannot parse.
+const caveat = localFont({
+  src: "./fonts/caveat-variable.woff2",
+  weight: "400 500",
+  display: "swap",
+  variable: "--font-caveat",
+  preload: false,
 })
 
+const siteUrl = getSiteUrl()
+
 export const metadata: Metadata = {
-  title: {
-  default: "有道狸——AI Full Stack",
-  template: "%s | 有道狸",
-},
-  description: "我是有道狸（有道理），就读于电子科大的29届本科生，目前的方向是AI全栈",
+  metadataBase: siteUrl,
+  title: { default: SITE_TITLE, template: "%s | 有道狸" },
+  description: SITE_DESCRIPTION,
+  applicationName: "有道狸",
+  robots: siteUrl ? { index: true, follow: true } : { index: false, follow: false },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

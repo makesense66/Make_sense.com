@@ -1,0 +1,5 @@
+# Local verification output is not deployment input
+artifacts/
+.pnpm-store/
+.env*
+!.env.example

@@ -13,7 +13,6 @@ export function EssayCard({ essay }: { essay: Essay }) {
           <span aria-hidden="true" className={styles.wrapping} />
         </div>
         <div className={styles.caption}>
-          {essay.isTestData && <span className={styles.testLabel}>功能测试数据</span>}
           <h2>{essay.title}</h2>
           <time dateTime={essay.date}>{essay.date}</time>
           <p className={styles.summary}>{essay.summary}</p>

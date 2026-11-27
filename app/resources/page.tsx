@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
+import { notFound } from "next/navigation"
 
-import titleStyles from "@/components/page-title.module.css"
+import { RESOURCES_ENABLED } from "@/lib/navigation"
 
 import { SectionPage } from "@/components/section-page"
 import { ResourceList } from "@/features/resources/components/resource-list"
@@ -12,8 +13,10 @@ export const metadata: Metadata = {
 }
 
 export default function ResourcesPage() {
+  if (!RESOURCES_ENABLED) notFound()
+
   return (
-    <SectionPage titleClassName={titleStyles.title} title="资源推荐" description="精选开发工具、AI 工具、学习资源与设计灵感。">
+    <SectionPage title="工具/资源推荐" headline="Tools, resources, and ideas worth keeping close." description="精选开发工具、AI 工具、学习资源与设计灵感。">
       <ResourceList resources={RESOURCES} />
     </SectionPage>
   )

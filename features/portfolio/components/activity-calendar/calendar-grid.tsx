@@ -15,7 +15,7 @@ type CalendarGridProps = {
 }
 
 // 颜色引用整站变量，切换网站主题时同步变化。
-const COLORS = [7, 25, 45, 65, 90].map(
+const COLORS = [7, 14, 21, 28, 35].map(
   (opacity) => "color-mix(in oklab, var(--foreground) " + opacity + "%, transparent)"
 )
 

@@ -12,11 +12,11 @@ export function ResourceList({ resources }: { resources: Resource[] }) {
   return (
     <section aria-label="精选资源">
       {resources.some((resource) => resource.isExample) && (
-        <p className="border-b border-line p-4 text-xs leading-6 text-muted-foreground">
+        <p className="screen-line-bottom isolate p-4 text-xs after:z-1 leading-6 text-muted-foreground">
           当前为功能示例资源，不代表站长的使用经历或真实推荐评价；正式内容后续替换。
         </p>
       )}
-      <div className="space-y-3 border-b border-line p-4">
+      <div className="screen-line-bottom isolate space-y-3 p-4 after:z-1">
         <div className="flex flex-wrap gap-2" role="group" aria-label="资源分类">
           {(["全部", ...RESOURCE_CATEGORIES] as const).map((item) => (
             <button

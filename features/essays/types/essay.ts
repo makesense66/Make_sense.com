@@ -5,5 +5,4 @@ export type Essay = {
   summary: string
   content: string
   coverImage?: string
-  isTestData?: boolean
 }

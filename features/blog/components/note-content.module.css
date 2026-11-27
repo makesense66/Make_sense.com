@@ -1,0 +1,9 @@
+.note { min-width: 0; }
+.note h4 { font-size: 1.0625rem; }
+.note :is(h5, h6) { margin-block: 1.5rem 0.75rem; font-size: 1rem; font-weight: 500; }
+.tableScroll { max-width: 100%; overflow-x: auto; }
+.tableScroll table { width: 100%; border-collapse: collapse; font-size: 0.875rem; }
+.tableScroll :is(th, td) { border: 1px solid var(--line); padding: 0.5rem 0.75rem; }
+.tableScroll th { background: var(--muted); font-weight: 500; }
+.note img { display: block; max-width: 100%; height: auto; border-radius: 0.5rem; }
+.note :global(.katex-display) { max-width: 100%; overflow-x: auto; overflow-y: hidden; padding-block: 0.25rem; }

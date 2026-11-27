@@ -1,16 +1,19 @@
 import type { Metadata } from "next"
+import { pageMetadata } from "@/lib/metadata"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 
-import { PostContent } from "@/features/blog/components/post-content"
-import { getPostBySlug, POSTS } from "@/features/blog/data/posts"
+import { NoteContent } from "@/features/blog/components/note-content"
+import { getPostBySlug, getPosts } from "@/features/blog/data/posts"
 
 type BlogPostPageProps = {
   params: Promise<{ slug: string }>
 }
 
 export function generateStaticParams() {
-  return POSTS.map((post) => ({ slug: post.slug }))
+  const params = getPosts().map(post => ({ slug: post.slug }))
+  // Cache Components needs a validation param for an empty collection; this is not an article.
+  return params.length ? params : [{ slug: "__empty__" }]
 }
 
 export async function generateMetadata({
@@ -22,10 +25,7 @@ export async function generateMetadata({
   if (!post) {
     notFound()
   }
-  return {
-    title: post.title,
-    description: post.summary,
-  }
+  return pageMetadata(post.title, post.summary, "/blog/" + encodeURIComponent(post.slug), post.date)
 }
 
 export default async function BlogPostPage({ params }: BlogPostPageProps) {
@@ -37,9 +37,9 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
   }
 
   return (
-    <main className="w-full px-2">
+    <main className="w-full overflow-x-clip px-2">
       <article className="mx-auto min-h-screen w-full border-x border-border md:max-w-3xl">
-        <nav className="border-b border-line p-4" aria-label="文章导航">
+        <nav className="screen-line-bottom isolate p-4 after:z-1" aria-label="文章导航">
           <Link
             href="/blog"
             className="rounded text-sm text-muted-foreground hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-foreground/30"
@@ -56,10 +56,11 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             {post.date}
           </time>
           <p className="text-sm leading-7 text-muted-foreground">{post.summary}</p>
+          {post.tags.length > 0 && <ul aria-label="文章标签" className="flex flex-wrap gap-2 text-xs text-muted-foreground">{post.tags.map(tag => <li key={tag} className="rounded border border-line px-2 py-1">{tag}</li>)}</ul>}
         </header>
 
-        <div className="border-t border-line p-4 sm:p-6">
-          <PostContent content={post.content} />
+        <div className="screen-line-top isolate p-4 before:z-1 sm:p-6">
+          <NoteContent content={post.content} />
         </div>
       </article>
     </main>
